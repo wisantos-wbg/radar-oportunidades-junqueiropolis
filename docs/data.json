@@ -1,6 +1,6 @@
 {
   "transferegov": {
-    "geradoEm": "2026-12-06",
+    "geradoEm": "2026-12-07",
     "municipio": "Junqueirópolis",
     "ibge": 3526001,
     "totalProgramasAbertos": 0,
@@ -82,234 +82,14 @@
     ]
   },
   "pncp": {
-    "geradoEm": "2026-12-06",
+    "geradoEm": "2026-12-07",
     "janelaDias": 30,
     "modalidadesConsultadas": [
       "Manifestação de Interesse",
       "Credenciamento"
     ],
-    "totalAvisos": 1877,
+    "totalAvisos": 1787,
     "avisos": [
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "CAMARA MUNICIPAL DE VARZEA PAULISTA",
-        "uf": "SP",
-        "municipio": "Várzea Paulista",
-        "objeto": "Credenciamento de instituicao bancaria e cooperativas de credito  autorizada pelo Banco Central do Brasil  para prestar servicos de concessao de emprestimos  mediante consignacao em folha de pagamento  aos servidores efetivos ativos e vereadores da Camara Municipal de Varzea Paulista.",
-        "dataPublicacao": "2026-11-06T08:59:55",
-        "numeroControlePNCP": "51863884000149-1-000026/2026",
-        "linkSistemaOrigem": " "
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE RIFAINA",
-        "uf": "SP",
-        "municipio": "Rifaina",
-        "objeto": "AQUISIÇÃO DE ALIMENTOS IN NATURA, JÁ MONTADOS, INCLUINDO FRUTAS, VERDURAS E LEGUMES, DESTINADOS À DISTRIBUIÇÃO ÀS FAMÍLIAS ATENDIDAS PELO PROGRAMA DE SEGURANÇA ALIMENTAR E NUTRICIONAL DE RIFAINA, POR MEIO DE PROJETO DENOMINADO \"CESTA VERDE\", INSTITUÍDO PELA LEI MUNICIPAL Nº 1.994 DE 22 DE SETEMBRO DE 2021",
-        "dataPublicacao": "2026-11-06T09:08:34",
-        "numeroControlePNCP": "45318995000171-1-000229/2026",
-        "linkSistemaOrigem": "https://www.rifaina.sp.gov.br/utilidade-publica.php?Tipo=2"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE MONTE MOR",
-        "uf": "SP",
-        "municipio": "Monte Mor",
-        "objeto": "CREDENCIAMENTO de pessoas jurídicas, para a prestação de SERVIÇOS DA SAÚDE para as unidades de saúde da Coordenação de Atenção Urgência e Emergência e Coordenação de Atenção Especializada, da Secretaria da Saúde do Município de Monte Mor, conforme especificações contidas neste Termo de Referência.",
-        "dataPublicacao": "2026-11-06T09:30:02",
-        "numeroControlePNCP": "45787652000156-1-000274/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE MONTE MOR",
-        "uf": "SP",
-        "municipio": "Monte Mor",
-        "objeto": "CADASTRAMENTO E CREDENCIAMENTO DE PROFISSIONAIS ESPECIALIZADOS, PESSOAS JURÍDICAS, PARA COMPOR O BANCO DE PARECERISTAS DA PREFEITURA MUNICIPAL DE MONTE MOR, POR MEIO DA SECRETARIA MUNICIPAL DE CULTURA E TURISMO, COM A FINALIDADE DE ATUAREM NA ANÁLISE TÉCNICA E SELEÇÃO DE PROJETOS CULTURAIS INSCRITOS EM EDITAIS DE CHAMAMENTO PÚBLICO A SEREM PUBLICADOS NO ÂMBITO DAS POLÍTICAS DE FOMENTO CULTURAL, EM ESPECIAL OS VINCULADOS À POLÍTICA NACIONAL ALDIR BLANC DE FOMENTO À CULTURA (PNAB)",
-        "dataPublicacao": "2026-11-06T09:33:36",
-        "numeroControlePNCP": "45787652000156-1-000275/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE MONTE MOR",
-        "uf": "SP",
-        "municipio": "Monte Mor",
-        "objeto": "Credenciamento de pessoas jurídicas compostas por profissionais da área de dança para atuação na execução de aulas de ritmos e danças, nos termos da Lei nº 14.133/2021 e demais disposições constantes do edital.",
-        "dataPublicacao": "2026-11-06T09:45:40",
-        "numeroControlePNCP": "45787652000156-1-000276/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE MONTE MOR",
-        "uf": "SP",
-        "municipio": "Monte Mor",
-        "objeto": "CREDENCIAMENTO PÚBLICO, VISANDO A CONTRATAÇÃO DE PROFISSIONAIS INTERESSADOS EM DESENVOLVER PROJETOS/OFICINAS ESPORTIVAS E PRESTAR SERVIÇOS PARA A SECRETARIA MUNICIPAL DE ESPORTES",
-        "dataPublicacao": "2026-11-06T10:06:19",
-        "numeroControlePNCP": "45787652000156-1-000277/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE MONTE MOR",
-        "uf": "SP",
-        "municipio": "Monte Mor",
-        "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS REPRESENTANTES DE ATRAÇÕES ARTÍSTICAS PARA APRESENTAÇÕES EM EVENTOS REALIZADOS NO MUNICÍPIO DE MONTE MOR.",
-        "dataPublicacao": "2026-11-06T10:10:27",
-        "numeroControlePNCP": "45787652000156-1-000278/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE MONTE MOR",
-        "uf": "SP",
-        "municipio": "Monte Mor",
-        "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS FORMADAS POR ARTE-EDUCADORES PARA ATUAREM EM OFICINAS CULTURAIS, com o objetivo de viabilizar a execução do cronograma de atividades do Projeto Laboratório Cultural, promovido pela Secretaria Municipal de Cultura e Turismo de Monte Mor, de maneira descentralizada, abrangendo diversos polos culturais do município, podendo as contratações decorrentes deste credenciamento ser custeadas, total ou parcialmente, com recursos oriundos do Convênio nº 2025CV00037, celebrado entre o Município de Monte Mor, conforme o ProjetoCREDENCIAMENTO DE PESSOAS JURÍDICAS FORMADAS POR ARTE-EDUCADORES PARA ATUAREM EM OFICINAS CULTURAIS, com o objetivo de viabilizar a execução do cronograma de atividades do Projeto Laboratório Cultural, promovido pela Secretaria Municipal de Cultura e Turismo de Monte Mor, de maneira descentralizada, abrangendo diversos polos culturais do município, podendo as contratações decorrentes deste credenciamento ser custeadas, total ou parcialmente, com recursos oriundos do Convênio nº 2025CV00037, celebrado entre o Município de Monte Mor, conforme o Projeto",
-        "dataPublicacao": "2026-11-06T10:15:42",
-        "numeroControlePNCP": "45787652000156-1-000279/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE MONTE MOR",
-        "uf": "SP",
-        "municipio": "Monte Mor",
-        "objeto": "seleção de 01 (um) projeto artístico para a produção integral e circulação de espetáculo teatral inédito, com a finalidade de viabilizar a execução das ações previstas no Projeto Laboratório Cultural, promovido pela Secretaria Municipal de Cultura e Turismo do Município de Monte Mor",
-        "dataPublicacao": "2026-11-06T10:30:14",
-        "numeroControlePNCP": "45787652000156-1-000280/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE MONTE MOR",
-        "uf": "SP",
-        "municipio": "Monte Mor",
-        "objeto": "Celebração de Termo de Ocupação com empresa especializada na realização de eventos para a organização, promoção e exploração do evento denominado FESTA DO PEÃO DE MONTE MOR a ser realizado no mês de maio de 2026, com uso gratuito do espaço, podendo explorar, por conta e risco, a comercialização dos camarotes, áreas vip’s, praça de alimentação, captação de patrocínio, estandes, parque de diversões e estacionamento, sem repasse de recursos pela administração pública",
-        "dataPublicacao": "2026-11-06T10:52:57",
-        "numeroControlePNCP": "45787652000156-1-000281/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE MONTE MOR",
-        "uf": "SP",
-        "municipio": "Monte Mor",
-        "objeto": "CREDENCIAMENTO PARA SERVIÇOS DE ACOLHIMENTO INSTITUCIONAL PARA ATENDIMENTO A IDOSOS COM 60 ANOS OU MAIS, DE AMBOS OS SEXOS, INDEPENDENTES E/OU COM DIVERSOS GRAUS DE DEPENDÊNCIA SENDO ELES GRAU I, II E III",
-        "dataPublicacao": "2026-11-06T11:00:48",
-        "numeroControlePNCP": "45787652000156-1-000282/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE AMERICO BRASILIENSE",
-        "uf": "SP",
-        "municipio": "Américo Brasiliense",
-        "objeto": "credenciamento de pessoas jurídicas\nespecializadas para prestação, sob demanda, de serviços de manutenção preventiva e corretiva\nda frota vinculada ao Departamento Municipal de Saúde, com mão de obra especializada e\nfornecimento e aplicação, quando autorizados, de peças, componentes, acessórios e materiais\nnecessários aos reparos, nas condições estabelecidas no Termo de Referência e no edital",
-        "dataPublicacao": "2026-11-06T12:20:13",
-        "numeroControlePNCP": "43976166000150-1-000103/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE ARARAS",
-        "uf": "SP",
-        "municipio": "Araras",
-        "objeto": "Credenciamento de oficinas mecânicas especializadas para a prestação, sob demanda, de serviços de manutenção de bombas injetoras e bicos injetores diesel dos veículos, máquinas e equipamentos pertencentes à frota do Município de Araras.",
-        "dataPublicacao": "2026-11-06T13:06:34",
-        "numeroControlePNCP": "44215846000114-1-000211/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE BREJO ALEGRE",
-        "uf": "SP",
-        "municipio": "Brejo Alegre",
-        "objeto": "Credenciamento de empresas especializadas na prestação de serviços de manutenção preventiva e corretiva, fornecimento de peças e acessórios, para a frota de veículos do Município, por meio de Sistema de Credenciamento por Mercado Fluido, fundamentada",
-        "dataPublicacao": "2026-11-06T14:07:40",
-        "numeroControlePNCP": "01614087000150-1-000392/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE BOA ESPERANCA DO SUL",
-        "uf": "SP",
-        "municipio": "Boa Esperança do Sul",
-        "objeto": "CREDENCIAMENTO DE INSTITUIÇÕES FINANCEIRAS, COOPERATIVAS DE CRÉDITO E DEMAIS ENTIDADES LEGALMENTE HABILITADAS, OBSERVADAS AS AUTORIZAÇÕES REGULATÓRIAS EXIGÍVEIS, PARA OPERACIONALIZAÇÃO DAS MODALIDADES DE CONSIGNAÇÃO FACULTATIVA ADMITIDAS PELA LEI MUNICIPAL Nº 1.420, DE 22 DE SETEMBRO DE 2026, DESTINADAS AOS SERVIDORES PÚBLICOS ESTATUTÁRIOS, EMPREGADOS PÚBLICOS REGIDOS PELA CONSOLIDAÇÃO DAS LEIS DO TRABALHO – CLT E OCUPANTES DE CARGOS EM COMISSÃO DO MUNICÍPIO DE BOA ESPERANÇA DO SUL/SP, ",
-        "dataPublicacao": "2026-11-06T14:19:53",
-        "numeroControlePNCP": "46717104000112-1-000057/2026",
-        "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]tbSHJpUDlVCJeYWz5/4E7cnkgE76H5IOOP0hIEp2Qk8LqCRe2dHVAZfoXA3ziIhCJtsazcF0SL6uqH1ULjY1BYVPQ1vUeUunJD5yz8cHW2g="
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE AMERICO BRASILIENSE",
-        "uf": "SP",
-        "municipio": "Américo Brasiliense",
-        "objeto": "Credenciamento de pessoas jurídicas especializadas para prestação, em caráter complementar à rede pública, de serviços médicos na área de Angiologia e Cirurgia Vascular, compreendendo consultas médicas especializadas, exames de Ultrassonografia - USG com Doppler arterial ou venoso unilateral e sessões de escleroterapia com espuma para varizes, destinados aos usuários encaminhados e previamente autorizados pelo Município de Américo\nBrasiliense.",
-        "dataPublicacao": "2026-11-06T14:49:04",
-        "numeroControlePNCP": "43976166000150-1-000104/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE GUARIBA",
-        "uf": "SP",
-        "municipio": "Guariba",
-        "objeto": "CONTRATACAO DE ARTISTAS E PROFISSIONAIS DE ARTE E CULTURA  POR MEIO DE CREDENCIAMENTO  PARA A PRESTACAO DE SERVICOS ARTISTICOS E CULTURAIS  A FIM DE ATENDER A PROGRAMACAO DE EVENTOS  PROJETOS E DEMAIS ATIVIDADES CULTURAIS PROMOVIDAS PELO DEPARTAMENTO DE DIFUSAO CULTURAL DO MUNICIPIO DE GUARIBA.",
-        "dataPublicacao": "2026-11-06T14:49:23",
-        "numeroControlePNCP": "48664304000180-1-000271/2026",
-        "linkSistemaOrigem": " "
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE SAO CARLOS",
-        "uf": "SP",
-        "municipio": "São Carlos",
-        "objeto": "Contratação do proponente LUCINEI ALVES CUSTODIO , para apresentação da Banda Onnix, selecionado e classificado no Edital do Chamamento Público 01/2025, para seleção de artistas, duplas e trios, e grupos artísticos, para o Evento \" Festa de São Carlos Borromeu\", que será realizada no dia 07 de novembro de 2026, na Catedral de São Carlos – Praça Dom Marcondes Homem de Mello s/n - Centro, as 19h.",
-        "dataPublicacao": "2026-11-06T14:58:03",
-        "numeroControlePNCP": "45358249000101-1-001151/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE BRODOWSKI",
-        "uf": "SP",
-        "municipio": "Brodowski",
-        "objeto": "Credenciamento de LEILOEIROS PÚBLICOS OFICIAIS interessadas em atuar nas licitações, na modalidade Leilão Oficial (exclusivamente eletrônico), para venda de bens imóveis e bens móveis e materiais de uso e consumo pertencentes ao município de Brodowski, estado de São Paulo, que forem considerados alienáveis, quando imóveis e inservíveis.",
-        "dataPublicacao": "2026-11-06T16:40:11",
-        "numeroControlePNCP": "45301652000102-1-000596/2026",
-        "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]NYxt_2ksVaij6cipnxa5JIeK8Jm6zRHN2GyGqDubfz0QNyzZaCtFPn36lNdXwzUg61joiMGVYpA37YtJ9DBz/e7Q26xJOmSxq2xh1mtL4OE="
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE VINHEDO",
-        "uf": "SP",
-        "municipio": "Vinhedo",
-        "objeto": "Credenciamento de pessoas jurídicas para futura contratação de serviços musicais, destinados à composição da programação oficial da 63ª Festa da Uva e 15ª Festa do Vinho de Vinhedo FUVV 2027 - Credenciamento pelo link https://bit.ly/fuvv2027_musicais",
-        "dataPublicacao": "2026-11-06T16:59:53",
-        "numeroControlePNCP": "46446696000185-1-000373/2026",
-        "linkSistemaOrigem": "http://licitavinhedo.balkertecnologia.com.br"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE VINHEDO",
-        "uf": "SP",
-        "municipio": "Vinhedo",
-        "objeto": "Credenciamento de pessoas jurídicas para futura contratação de serviços técnicos e artísticos itinerantes, destinados à composição da programação oficial da 63ª Festa da Uva e 15ª Festa do Vinho de Vinhedo FUVV 2027 - Link para credencimento https://bit.ly/fuvv2027_itinerantes",
-        "dataPublicacao": "2026-11-06T17:08:07",
-        "numeroControlePNCP": "46446696000185-1-000375/2026",
-        "linkSistemaOrigem": "http://licitavinhedo.balkertecnologia.com.br"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "SAO PAULO SECRETARIA DA ADMINISTRACAO PENITENCIARIA",
-        "uf": "SP",
-        "municipio": "Guariba",
-        "objeto": "AQUISIÇÃO DE GENEROS ALIMENTICIOS HORTIFRUTIGRANJEIROS, JAN A ABRIL 2027, ATRAVÉS DO PPAIS",
-        "dataPublicacao": "2026-11-06T17:46:32",
-        "numeroControlePNCP": "96291141000180-1-000034/2027",
-        "linkSistemaOrigem": null
-      },
       {
         "modalidade": "Credenciamento",
         "orgao": "MUNICIPIO DE PIQUETE",
@@ -2952,933 +2732,33 @@
       },
       {
         "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE CONQUISTA",
-        "uf": "MG",
-        "municipio": "Conquista",
-        "objeto": "[LICITANET] - Credenciamento de pessoa jurídica ou empresa especializada para a prestação de serviços médicos na especialidade de Psiquiatria (Infantil e Adulto), visando à realização de atendimentos aos usuários do Sistema Único de Saúde – SUS do Município de Conquista/MG que deles necessitem, por meio da Secretaria Municipal de Saúde",
-        "dataPublicacao": "2026-11-06T07:17:32",
-        "numeroControlePNCP": "18428888000123-1-000210/2026",
-        "linkSistemaOrigem": "https://licitanet.com.br/sessao/206923"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE NOVA PETROPOLIS",
-        "uf": "RS",
-        "municipio": "Nova Petrópolis",
-        "objeto": "Credenciamento para eventual e futura contratacao de servicos de planos de assistencia a saude para os servidores  sem dedicacao exclusiva de mao de obra  com selecao a criterio do proprio beneficiario.",
-        "dataPublicacao": "2026-11-06T08:08:18",
-        "numeroControlePNCP": "88572748000100-1-000419/2026",
-        "linkSistemaOrigem": " "
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE IBIAI",
-        "uf": "MG",
-        "municipio": "Ibiaí",
-        "objeto": "CREDENCIAMENTO DE PESSOAS FÍSICAS OU JURÍDICAS PARA CONTRATAÇÕES DE SERVIÇOS DE RECOLHIMENTO E TRANSPORTE DE RESÍDUOS SÓLIDOS NÃO PERIGOSOS COMPATÍVEIS COM CAMINHÃO DE CAPACIDADE ÚTIL DE 5.000 KG A 6.000 KG, EM ÁREAS URBANAS E RURAIS DE IBIAÍ ? MG, COM MOTORISTA, MANUTENÇÃO E DEMAIS CUSTOS OPERACIONAIS A CARGO DO CONTRATADO, EXCETO COMBUSTÍVEL, FORNECIDO PELO MUNICÍPIO",
-        "dataPublicacao": "2026-11-06T08:23:48",
-        "numeroControlePNCP": "16899700000108-1-000089/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE NINHEIRA",
-        "uf": "MG",
-        "municipio": "Ninheira",
-        "objeto": "CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS PARA PRESTAÇÃO DE SERVIÇOS DE ARBITRAGEM EM PARTIDAS, TORNEIOS E COMPETIÇÕES DE FUTEBOL DE CAMPO E FUTSAL, INCLUINDO ÁRBITROS, BANDEIRINHAS, MESÁRIOS E GANDULAS, PARA ATENDIMENTO ÀS DEMANDAS DO MUNICÍPIO DE NINHEIRA/MG.",
-        "dataPublicacao": "2026-11-06T08:36:15",
-        "numeroControlePNCP": "01612495000172-1-000286/2026",
-        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/118392"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "SECRETARIA DE ESTADO DA SEGURANCA PUBLICA",
-        "uf": "PR",
-        "municipio": "Curitiba",
-        "objeto": "Chamamento público para seleção de interessados na utilização de espaços públicos para uso de estrutura física e uso de mão de obra prisional nos estabelecimentos penais na COLÔNIA PENAL INDUSTRIAL DE MARINGÁ - CPIM, Regional de Maringá no Estado do Paraná, mediante adesão às condições previstas na Minuta de Termo de Cooperação e Permissão de Uso, sem transferência de recursos, em apoio ao Departamento de Polícia Penal - DEPPEN.",
-        "dataPublicacao": "2026-11-06T08:40:17",
-        "numeroControlePNCP": "76416932000181-1-000009/2027",
+        "orgao": "MUNICIPIO DE ESPIRITO SANTO DO PINHAL",
+        "uf": "SP",
+        "municipio": "Espírito Santo do Pinhal",
+        "objeto": "CONTRATAÇÃO DE LEILOEIRO OFICIAL PARA A REALIZAÇÃO DE LEILÃO DE BENS INSERVÍVEIS DA PREFEITURA MUNICIPAL DE ESPÍRITO SANTO DO PINHAL - S.P.",
+        "dataPublicacao": "2026-12-07T08:30:34",
+        "numeroControlePNCP": "45739083000173-1-001282/2026",
         "linkSistemaOrigem": null
       },
       {
         "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE CEREJEIRAS",
-        "uf": "RO",
-        "municipio": "Cerejeiras",
-        "objeto": "Chamamento Público para a contratação de técnicos de karatê, ginástica rítmica e música",
-        "dataPublicacao": "2026-11-06T08:40:43",
-        "numeroControlePNCP": "04914925000107-1-000095/2026",
-        "linkSistemaOrigem": "https://transparencia.cerejeiras.ro.gov.br/novo/EXECUTIVO/compras-licitacoes/licitacao/2026/835/3?perPage=10&page=1"
+        "orgao": "MUNICIPIO DE QUATA",
+        "uf": "SP",
+        "municipio": "Quatá",
+        "objeto": "CREDENCIAMENTO PARA CONTRATAÇÃO DE PRESTADORES DE SERVIÇO DE SAUDE PARA EXAME DE DIAGNOSTICO",
+        "dataPublicacao": "2026-12-07T08:42:36",
+        "numeroControlePNCP": "44547313000130-1-000123/2026",
+        "linkSistemaOrigem": "https://www.quata.sp.gov.br/licitacoes"
       },
       {
         "modalidade": "Credenciamento",
-        "orgao": "FUNDO MUNICIPAL DE SAUDE DE TRES LAGOAS-MS",
-        "uf": "MS",
-        "municipio": "Três Lagoas",
-        "objeto": "Credenciamento de pessoas jurídicas especializadas na prestação de serviços laboratoriais de prótese dentária (Laboratório Regional de Prótese Dentária – LRPD), compreendendo a confecção de próteses totais maxilares e mandibulares, próteses parciais removíveis, próteses parciais acrílicas, bem como serviços de reembasamento e conserto de próteses dentárias, incluindo o fornecimento de mão de obra especializada, equipamentos, materiais e insumos necessários à execução dos serviços, destinados ao atendimento dos usuários do Sistema Único de Saúde (SUS), encaminhados pela Secretaria Municipal de Saúde de Três Lagoas/MS.",
-        "dataPublicacao": "2026-11-06T09:06:27",
-        "numeroControlePNCP": "13034603000156-1-000044/2026",
-        "linkSistemaOrigem": "http://gestaofin.treslagoas.ms.gov.br:8079/transparencia/"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "CONSORCIO DE DESENVOLVIMENTO INTERMUNICIPAL DOS MUNICIPIOS DO ALTO JACUI E ALTO DA SERRA BOTUCARAI/RS",
-        "uf": "RS",
-        "municipio": "Ibirubá",
-        "objeto": "credenciamento de PESSOAS JURIDICAS para atender futura e eventual demanda de servicos de pedreiro  carpinteiro  pintor e eletricista para os municipios consorciados",
-        "dataPublicacao": "2026-11-06T09:15:39",
-        "numeroControlePNCP": "03656200000195-1-000091/2026",
-        "linkSistemaOrigem": " "
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T09:17:28",
-        "numeroControlePNCP": "19843929000100-1-000857/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/874/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDO MUNICIPAL DE SAUDE",
-        "uf": "MS",
-        "municipio": "Bataguassu",
-        "objeto": "Credenciamento de pessoas jurídicas especializadas na prestação de serviços médicos oftalmológicos itinerantes, por meio de unidade móvel devidamente equipada, adaptada, regularizada e apta à realização de consultas oftalmológicas, destinadas ao atendimento da população residente nos assentamentos rurais, zonas rurais e Distrito de Nova Porto XV, no Município de Bataguassu/MS, conforme condições e exigências estabelecidas no Termo de Referência",
-        "dataPublicacao": "2026-11-06T09:17:31",
-        "numeroControlePNCP": "10836939000144-1-000053/2026",
-        "linkSistemaOrigem": "http://45.182.157.6:8079/transparencia/"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "SECRETARIA DE ESTADO DE GESTAO E RECURSOS HUMANOS",
-        "uf": "ES",
-        "municipio": "Vitória",
-        "objeto": "Credenciamento de Leiloeiros Oficiais para a prestação de serviços especializados de leiloaria destinados à alienação de bens imóveis dominicais pertencentes ao Estado do Espírito Santo e às suas entidades, quando aplicável.",
-        "dataPublicacao": "2026-11-06T09:20:17",
-        "numeroControlePNCP": "07162270000148-1-000065/2026",
-        "linkSistemaOrigem": "https://siades.es.gov.br/licitacao-pub/#/licitacao-visualizacao/2348/dados-edital"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE SENADOR SALGADO FILHO",
-        "uf": "RS",
-        "municipio": "Senador Salgado Filho",
-        "objeto": "[Portal de Compras Públicas] - CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS NA PRESTAÇÃO DE SERVIÇOS DE CONSERTO DE PNEUS, BALANCEAMENTO E GEOMETRIA PARA A FROTA DE VEÍCULOS DO MUNICÍPIO DE SENADOR SALGADO FILHO.",
-        "dataPublicacao": "2026-11-06T09:20:46",
-        "numeroControlePNCP": "01611536000106-1-000046/2026",
-        "linkSistemaOrigem": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Senador-Salgado-Filho-2320/CRED-303-2026-2026-522823"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T09:22:55",
-        "numeroControlePNCP": "19843929000100-1-000858/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/875/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T09:29:21",
-        "numeroControlePNCP": "19843929000100-1-000859/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/876/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE PARAMIRIM",
-        "uf": "BA",
-        "municipio": "Paramirim",
-        "objeto": "Procedimento auxiliar de credenciamento para \ncontratação de empresa especializada em serviços de hospedagem, para atender \na demanda das Secretarias Municipais e Órgãos Públicos, deste município de \nParamirim- Bahia.",
-        "dataPublicacao": "2026-11-06T09:33:33",
-        "numeroControlePNCP": "13675491000112-1-000436/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE SORRISO",
-        "uf": "MT",
-        "municipio": "Sorriso",
-        "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS ESPECIALIZADAS NA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS PESADOS, LOCAÇÃO DE CAÇAMBAS ESTACIONÁRIAS E TRANSPORTE DE CARGAS, PARA ATENDER ÀS DEMANDAS DAS SECRETARIAS MUNICIPAIS DE SORRISO – MT, CONFORME ESPECIFICAÇÕES E QUANTITATIVOS ESTABELECIDOS NO TERMO DE REFERÊNCIA E SEUS ANEXOS.",
-        "dataPublicacao": "2026-11-06T09:37:57",
-        "numeroControlePNCP": "03239076000162-1-000166/2026",
-        "linkSistemaOrigem": "sorriso/licitacoes/licitacao?id=6663"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE LAGOA SANTA",
-        "uf": "MG",
-        "municipio": "Lagoa Santa",
-        "objeto": "Credenciamento de estabelecimentos de Saúde para a realização de consultas medicas especializadas.",
-        "dataPublicacao": "2026-11-06T09:39:01",
-        "numeroControlePNCP": "73357469000156-1-000171/2026",
-        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/118231"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "COMANDO DA MARINHA",
-        "uf": "RJ",
-        "municipio": "Niterói",
-        "objeto": "Seleção de associações e/ou cooperativas de catadores de materiais recicláveis e reutilizáveis cadastradas no SINIR para firmar termo de compromisso para fins de coleta dos resíduos recicláveis e/ou reutilizáveis descartados no Complexo Naval de Mocangue.",
-        "dataPublicacao": "2026-11-06T09:45:42",
-        "numeroControlePNCP": "00394502000144-1-015544/2026",
+        "orgao": "MUNICIPIO DE BROTAS",
+        "uf": "SP",
+        "municipio": "Brotas",
+        "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS ESPECIALIZADAS NA PRESTAÇÃO DE SERVIÇOS DE FONOTERAPIA AMBULATORIAL, POR SESSÃO, DESTINADOS AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE - SUS ENCAMINHADOS PELA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE BROTAS/SP.",
+        "dataPublicacao": "2026-12-07T09:33:20",
+        "numeroControlePNCP": "46362927000172-1-000909/2026",
         "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T09:48:33",
-        "numeroControlePNCP": "19843929000100-1-000861/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/877/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE SAO GONCALO DO AMARANTE",
-        "uf": "CE",
-        "municipio": "São Gonçalo do Amarante",
-        "objeto": "CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS EM TRATAMENTO ESCLEROSANTE NÃO ESTÉTICO DE VARIZES, COM PESSOAL ESPECIALIZADO, EQUIPAMENTOS E INSUMOS DA CONTRATADA, PARA ATENDER AS NECESSIDADES DA SECRETARIA DE SAÚDE DO MUNICÍPIO DE SÃO GONÇALO DO AMARANTE/CE.",
-        "dataPublicacao": "2026-11-06T09:52:42",
-        "numeroControlePNCP": "07533656000119-1-000157/2026",
-        "linkSistemaOrigem": "http://precodereferencia.m2atecnologia.com.br/c/s5aXjxG0Swuq5y3gA2zg6g.A8d3VWVnyXeU/"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T09:55:38",
-        "numeroControlePNCP": "19843929000100-1-000862/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/878/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T10:00:46",
-        "numeroControlePNCP": "19843929000100-1-000863/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/879/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDO MUNICIPAL DE SAUDE DE BURITI ALEGRE",
-        "uf": "GO",
-        "municipio": "Buriti Alegre",
-        "objeto": "O presente Edital tem como objeto/serviços o “CHAMAMENTO PÚBLICO NA FORMA DE CREDENCIAMENTO de prestadores de serviços em saúde de pessoa jurídica para prestação de serviços de EXAMES LABORATORIAIS, (PATOLOGIA CLÍNICA), COMPREENDENDO A COLETA, ANÁLISE E DIAGNÓSTICO DE AMOSTRAS DE MATERIAIS BIOLÓGICOS, bem como a realização de EXAMES DE RAIO X (RADIODIAGNÓSTICO), COM A EMISSÃO DOS RESPECTIVOS LAUDOS.”",
-        "dataPublicacao": "2026-11-06T10:27:16",
-        "numeroControlePNCP": "11267244000151-1-000158/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T10:36:43",
-        "numeroControlePNCP": "19843929000100-1-000864/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/880/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE ALTO PARAGUAI",
-        "uf": "MT",
-        "municipio": "Alto Paraguai",
-        "objeto": "\"CREDENCIAMENTO DE PESSOA JURÍDICA E/OU PESSOA FÍSICA PARA PRESTAÇÃO DE SERVIÇOS COMUM DE INSTRUTOR PARA OS PROJETOS SOCIAIS DE CAPOEIRA, JUDÔ, DANÇAS/ARTES CÊNICAS, MUSICALIZAÇÃO/VOCAL/INSTRUMENTAL E DANÇA GINÁSTICA AERÓBICA, ESPORTE DE RAQUETE, JOGOS DE TABULEIRO, PRATICAS MANUAIS CORTE/COSTURA/CUSTOMIZAÇÃO E OFICINA DE INCLUSÃO DIGITAL PARA ATUAR NAS ATIVIDADES A SEREM DESENVOLVIDAS PARA O CENTRO DE REFERÊNCIA DE ASSISTÊNCIA SOCIAL – CRAS NO MUNICÍPIO DE ALTO PARAGUAI/MT.\"",
-        "dataPublicacao": "2026-11-06T10:39:36",
-        "numeroControlePNCP": "03648532000128-1-000039/2026",
-        "linkSistemaOrigem": "https://transparencia.agilicloud.com.br/altoparaguai/licitacoes/licitacao?id=1055"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE BARRA DO GARCAS",
-        "uf": "MT",
-        "municipio": "Barra do Garças",
-        "objeto": "REDENCIAMENTO DE INSTITUIÇÕES FINANCEIRAS AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL, PARA PRESTAÇÃO DE SERVIÇOS BANCÁRIOS DE RECEBIMENTO DE DOCUMENTOS DE ARRECADAÇÃO DE RECEITAS MUNICIPAIS, POR MEIO DE CANAIS DE ATENDIMENTO DISPONIBILIZADOS PEL",
-        "dataPublicacao": "2026-11-06T10:40:12",
-        "numeroControlePNCP": "03439239000150-1-000103/2026",
-        "linkSistemaOrigem": "https://www.gp.srv.br/transparencia_barradogarcas/servlet/licitacoes_v2?1"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE LAMIM",
-        "uf": "MG",
-        "municipio": "Lamim",
-        "objeto": "CREDENCIAMENTO DE DJs, PESSOAS FÍSICAS EOU JURÍDICAS, PARA REALIZAÇÃO DE APRESENTAÇÕES ARTÍSTICAS MUSICAIS EM EVENTOS PROMOVIDOS OU APOIADOS PELO MUNICÍPIO DE LAMIMMG",
-        "dataPublicacao": "2026-11-06T10:40:49",
-        "numeroControlePNCP": "24179426000112-1-000104/2026",
-        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/118435"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE SEARA",
-        "uf": "SC",
-        "municipio": "Seara",
-        "objeto": "CREDENCIAMENTO DE EMPRESA PARA A PRESTAÇÃO DE SERVIÇOS DE LAVAGEM DE VEÍCULOS PARA ATENDER AS DEMANDAS DO MUNICÍPIO DE SEARA.",
-        "dataPublicacao": "2026-11-06T10:43:34",
-        "numeroControlePNCP": "83024505000113-1-000310/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T10:46:54",
-        "numeroControlePNCP": "19843929000100-1-000865/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/881/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "CONSORCIO DE SANEAMENTO BASICO DO BAIXO SAO FRANCISCO SERGIPANO",
-        "uf": "SE",
-        "municipio": "Propriá",
-        "objeto": "[LICITANET] - Credenciamento de Leiloeiro Público Oficial para alienação, por leilão, de bens móveis (veículos, máquinas e equipamentos) inservíveis do Consórcio.",
-        "dataPublicacao": "2026-11-06T10:49:48",
-        "numeroControlePNCP": "15628708000169-1-000002/2026",
-        "linkSistemaOrigem": "https://licitanet.com.br/sessao/207176"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T10:51:42",
-        "numeroControlePNCP": "19843929000100-1-000866/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/882/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE IMBITUVA",
-        "uf": "PR",
-        "municipio": "Imbituva",
-        "objeto": "CREDENCIAMENTO DE ASSOCIAÇÕES E/OU COOPERATIVAS DA AGRICULTURA FAMILIAR PARA FORNECIMENTO DE GÊNEROS ALIMENTÍCIOS PARA O PROGRAMA ECOTROCA",
-        "dataPublicacao": "2026-11-06T10:55:08",
-        "numeroControlePNCP": "76175892000123-1-000222/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE TERAPIA INTENSIVA: serviços médicos na área de terapia intensiva em Unidade de Terapia Intensiva Adulto.",
-        "dataPublicacao": "2026-11-06T10:56:14",
-        "numeroControlePNCP": "19843929000100-1-000867/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/883/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE RIO BRANCO DO SUL",
-        "uf": "PR",
-        "municipio": "Rio Branco do Sul",
-        "objeto": "Credenciamento de empresas especializadas para prestação de serviço de transporte individualizado de crianças e adolescentes com deficiência, mobilidade reduzida ou necessidades específicas de saúde",
-        "dataPublicacao": "2026-11-06T11:04:05",
-        "numeroControlePNCP": "76105576000185-1-000197/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE CASCAVEL",
-        "uf": "PR",
-        "municipio": "Cascavel",
-        "objeto": "Credenciamento para contratação de empresas especializadas em fornecimento de derivados de petróleo e itens de matriz energética em \natendimento a Secretaria Municipal de Serviços e Obras Públicas e Secretaria Municipal de Agricultura, nos termos da tabela abaixo, conforme \ncondições e exigências estabelecidas neste serviço.",
-        "dataPublicacao": "2026-11-06T11:16:58",
-        "numeroControlePNCP": "76208867000107-1-000644/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE COQUEIROS DO SUL",
-        "uf": "RS",
-        "municipio": "Coqueiros do Sul",
-        "objeto": "Credenciamento de pessoas físicas ou jurídicas interessadas na prestação de serviços de Leiloeiro Oficial para a venda de bens móveis e imóveis inservíveis da Administração Municipal",
-        "dataPublicacao": "2026-11-06T11:19:21",
-        "numeroControlePNCP": "94703980000132-1-000089/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T11:23:55",
-        "numeroControlePNCP": "19843929000100-1-000869/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/884/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE MAMBAI",
-        "uf": "GO",
-        "municipio": "Mambaí",
-        "objeto": "CREDENCIAMENTO DE PESSOAS FÍSICAS E JURÍDICAS PARA A PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE EQUIPAMENTOS DE SONORIZAÇÃO, ILUMINAÇÃO, ESTRUTURAS TEMPORÁRIAS, PALCOS, TENDAS, MESAS, CADEIRAS, BRINQUEDOS RECREATIVOS E DEMAIS EQUIPAMENTOS E ACESSÓRIOS NECESSÁRIOS À REALIZAÇÃO DE EVENTOS, INCLUINDO, QUANDO APLICÁVEL, TRANSPORTE, MONTAGEM, INSTALAÇÃO, OPERAÇÃO E DESMONTAGEM, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DAS SECRETARIAS MUNICIPAIS, DEPARTAMENTOS, UNIDADES ADMINISTRATIVAS E DEMAIS SETORES DO MUNICÍPIO DE MAMBAÍ – GO.",
-        "dataPublicacao": "2026-11-06T11:29:14",
-        "numeroControlePNCP": "01740463000152-1-000310/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDO MUNICIPAL DE SAUDE",
-        "uf": "MS",
-        "municipio": "Inocência",
-        "objeto": "CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS DE TELERRADIOLOGIA, EM REGIME CONTÍNUO E ININTERRUPTO, 24 (VINTE E QUATRO) HORAS POR DIA, 7 (SETE) DIAS POR SEMANA, COMPREENDENDO A INTERPRETAÇÃO DE EXAMES DE RAIO-X, DIAGNÓSTICO E EMISSÃO DE LAUDOS MÉDICOS RADIOLÓGICOS, POR MEIO DE PLATAFORMA DIGITAL, PARA ATENDIMENTO DOS PACIENTES DA REDE MUNICIPAL DE SAÚDE DE INOCÊNCIA/MS.",
-        "dataPublicacao": "2026-11-06T11:37:13",
-        "numeroControlePNCP": "11095923000190-1-000034/2026",
-        "linkSistemaOrigem": "https://www.inocencia.ms.gov.br/portal/diario-oficial/ver/3266"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T11:39:36",
-        "numeroControlePNCP": "19843929000100-1-000870/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/885/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE DIAS D'AVILA",
-        "uf": "BA",
-        "municipio": "Dias d'Ávila",
-        "objeto": "Selecionar 01 (um) projeto de execução cultural, apresentado exclusivamente por grupo ou coletivo cultural formalmente constituído como pessoa jurídica, com CNPJ ativo, para realizar o Festival Norte e Nordeste de Fanfarras e Bandas no Ginásio de Esportes do Município de Dias d’Ávila-BA José da Cruz Azevedo. O festival deverá reunir, no mínimo, 10 (dez) bandas ou fanfarras participantes, provenientes de estados das regiões Norte e Nordeste, observadas as regras técnicas e competitivas da ANNEABAF (Associação Nordeste Norte de Bandas e Fanfarras), cuja versão oficial vigente deverá integrar o Plano de Trabalho e ser disponibilizada aos interessados.",
-        "dataPublicacao": "2026-11-06T11:47:40",
-        "numeroControlePNCP": "13394044000195-1-000089/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE CHUPINGUAIA",
-        "uf": "RO",
-        "municipio": "Chupinguaia",
-        "objeto": "Contratação de Credenciamento de Empresa para Prestação de Serviços Medicos Especialistas, conforme previsão contida no edital de chamamento para credenciamento nº 001/2025- - - - - - EDITAL CREDENCIAMETO PRESENCIAL 01-2025 - PJ-SERVI de 11/11/2025 (ID 761680) tendo como base o processo original nº 2235/2025.",
-        "dataPublicacao": "2026-11-06T11:48:56",
-        "numeroControlePNCP": "01587887000129-1-000272/2026",
-        "linkSistemaOrigem": "https://transparencia.chupinguaia.ro.gov.br/novo/LEGISLATIVO/compras-licitacoes/licitacao/2026/6535/3?perPage=10&page=1"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDO MUNICIPAL DE SAUDE DO MUNICPIO DE MARILANDIA DO SUL",
-        "uf": "PR",
-        "municipio": "Marilândia do Sul",
-        "objeto": "1.1.\tCredenciamento de pessoas jurídicas da área de saúde para prestação de serviços de Plantões Médicos para as áreas de Clinico Geral e especialidades de Pediatria, Psiquiatria, Ultrassonografia, Vascular e Plantões de Ginecologia e Obstetrícia, para atendimento na Rede Municipal de Saúde do Município de Marilândia do Sul",
-        "dataPublicacao": "2026-11-06T11:59:32",
-        "numeroControlePNCP": "09328892000129-1-000079/2026",
-        "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]K2IHFDMdnbDcIeb2ePtNC0XLga6jHtbhZ_6S7I4nJms5KR/ssQZiZQs73EKV5dK7bMlIivqC5Obo6pOvxnrAykJOpRyO4dm_ThAEl0ENdgU="
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE BOA ESPERANCA DO NORTE",
-        "uf": "ES",
-        "municipio": "Boa Esperança",
-        "objeto": "CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS PARA A PRESTAÇÃO, SOB DEMANDA, DE SERVIÇOS DE LOCAÇÃO DE CAMINHÕES, MÁQUINAS PESADAS, CAÇAMBAS ESTACIONÁRIAS, TRATORES 4X4 E DEMAIS MAQUINÁRIOS, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DA SECRETARIA MUNICIPAL DE OBRAS, TRANSPORTES, SERVIÇOS PÚBLICOS URBANOS E SANEAMENTO – SEMOTS E DA SECRETARIA MUNICIPAL DE AGRICULTURA, MEIO AMBIENTE, TURISMO E DESENVOLVIMENTO ECONÔMICO – SEMATE, DO MUNICÍPIO DE BOA ESPERANÇA DO NORTE/MT, ABRANGENDO A SEDE MUNICIPAL, OS DISTRITOS DE ÁGUA LIMPA E PIRATININGA, AS COMUNIDADES RURAIS, AS ESTRADAS VICINAIS E AS DEMAIS LOCALIDADES INTEGRANTES DO TERRITÓRIO MUNICIPAL.",
-        "dataPublicacao": "2026-11-06T12:09:06",
-        "numeroControlePNCP": "58673892000171-1-000020/2026",
-        "linkSistemaOrigem": "https://transparencia.agilicloud.com.br/prefboaesperanca-mt/licitacoes/licitacao?id=700"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE GUANAMBI",
-        "uf": "BA",
-        "municipio": "Guanambi",
-        "objeto": "Credenciamento de empresas especializadas para fornecimento de peças, componentes e acessórios automotivos genuínos, originais ou de qualidade e desempenho equivalentes, e para prestação de serviços de manutenção preventiva e corretiva, destinados aos veículos automotores, máquinas e equipamentos que compõem a frota oficial do Município de Guanambi – BA",
-        "dataPublicacao": "2026-11-06T12:14:08",
-        "numeroControlePNCP": "13982640000196-1-000157/2026",
-        "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]vvAfUfXujoIL00z/xgLZdytD6F7Vw77UzaSsm1sYYGAAVkhQ13Ad7yn2ftQozDZ0xHnvZkTJLlUdCGGE6R4LkyyI7DVQlxVNSSGtg5JBXlE="
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDO MUNICIPAL DE CULTURA",
-        "uf": "AM",
-        "municipio": "Manaus",
-        "objeto": "Constitui objeto o credenciamento nacional de pessoas físicas e/ou Jurídicas (incluindo Microempreendedores Individuais – MEI), com qualificação e experiência profissional comprovadas, para eventual contratação de serviços técnicos especializados de análise, avaliação, classificação e emissão de pareceres fundamentados sobre projetos apresentados aos seguintes instrumentos:\nI – Edital de Arranjos Regionais Manaus – Audiovisual, financiado com recursos municipais.\nII – Edital de Arranjos Regionais Manaus – Audiovisual, financiado com recursos federais, respeitadas as condições específicas do respectivo programa de fomento",
-        "dataPublicacao": "2026-11-06T12:16:34",
-        "numeroControlePNCP": "07074697000194-1-000029/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE PANAMBI",
-        "uf": "RS",
-        "municipio": "Panambi",
-        "objeto": "CHAMAMENTO PÚBLICO PARA A SELEÇÃO DE ORGANIZAÇÕES DA SOCIEDADE CIVIL - OSC, LOCALIZADAS NESTE MUNICÍPIO, INTERESSADAS EM CELEBRAR TERMO DE FOMENTO PARA A CONSECUÇÃO DE FINALIDADES DE INTERESSE PÚBLICO, QUE TENHA POR OBJETO A EXECUÇÃO DE PROJETOS VOLTADOS: AO ATENDIMENTO E ACOLHIMENTO DE CRIANÇAS E ADOLESCENTES EM SITUAÇÃO RISCO; ATENDIMENTO DE CRIANÇAS E ADOLESCENTES COM DEFICIÊNCIA; PREVENÇÃO DE SITUAÇÕES DE VULNERABILIDADES VOLTADAS ÀS CRIANÇAS E ADOLESCENTE, PREVENÇÃO AO USO DE DROGAS VOLTADAS A CRIANÇAS E ADOLESCENTES.",
-        "dataPublicacao": "2026-11-06T12:21:01",
-        "numeroControlePNCP": "88702089000189-1-000106/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE GINECOLOGIA E OBSTETRICIA: Serviços médicos na área de atuação Ginecologia e Obstetricia.",
-        "dataPublicacao": "2026-11-06T12:31:55",
-        "numeroControlePNCP": "19843929000100-1-000871/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/886/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "SUP. EST. DE LICITACAO",
-        "uf": "RO",
-        "municipio": "Porto Velho",
-        "objeto": "Chamamento Público tem por finalidade selecionar Organização da Sociedade Civil – OSC, regularmente constituída, que atenda aos requisitos legais e demonstre capacidade técnica e operacional compatível com o objeto da parceria, para a celebração de Termo de Colaboração destinado à organização, operacionalização e execução do 3º Fórum com Leite, do 5º Concurso de Qualidade dos Queijos de Rondônia – ConQueijo e da Cerimônia de Premiação",
-        "dataPublicacao": "2026-11-06T12:51:33",
-        "numeroControlePNCP": "04696490000163-1-000018/2027",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE GINECOLOGIA E OBSTETRICIA: Serviços médicos na área de atuação Ginecologia e Obstetricia.",
-        "dataPublicacao": "2026-11-06T13:04:26",
-        "numeroControlePNCP": "19843929000100-1-000873/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/887/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE TERAPIA INTENSIVA: serviços médicos na área de terapia intensiva em Unidade de Terapia Intensiva Adulto.",
-        "dataPublicacao": "2026-11-06T13:09:41",
-        "numeroControlePNCP": "19843929000100-1-000874/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/888/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T13:14:37",
-        "numeroControlePNCP": "19843929000100-1-000875/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/889/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE NOVA TRENTO",
-        "uf": "SC",
-        "municipio": "Nova Trento",
-        "objeto": "serviços como oficineiros, com a finalidade de atender à demanda da Secretaria Municipal de \nEducação de Nova Trento, no desenvolvimento de oficinas pedagógicas, culturais, artísticas e \nesportivas no contraturno e/ou escola em tempo integral na Rede Municipal de Ensino, conforme \ncondições, especificações e exigências estabelecidas no edital e seus anexos.",
-        "dataPublicacao": "2026-11-06T13:16:17",
-        "numeroControlePNCP": "82925025000160-1-000117/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE IMBITUVA",
-        "uf": "PR",
-        "municipio": "Imbituva",
-        "objeto": "SERVIÇOS FUNERAIS DESTINADOS AO ATENDIMENTO DE FAMÍLIAS E INDIVÍDUOS EM SITUAÇÃO DE VULNERABILIDADE SOCIAL DO MUNICÍPIO DE IMBITUVA, CONFORME PREVISÃO DA LEI MUNICIPAL Nº 1.905/2022",
-        "dataPublicacao": "2026-11-06T13:20:26",
-        "numeroControlePNCP": "76175892000123-1-000223/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE ONCOLOGIA: serviços médicos na área de oncologia em ambulatório, Quimioterapia e Unidade de decisão Clínica ¿",
-        "dataPublicacao": "2026-11-06T13:20:27",
-        "numeroControlePNCP": "19843929000100-1-000876/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/890/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE PRESIDENTE TANCREDO NEVES",
-        "uf": "BA",
-        "municipio": "Presidente Tancredo Neves",
-        "objeto": "Credenciamento de empresas especializadas para prestacao de servicos graficos destinados ao atendimento das necessidades das Secretarias Municipais de Presidente Tancredo NevesBa",
-        "dataPublicacao": "2026-11-06T13:25:26",
-        "numeroControlePNCP": "13071253000106-1-000235/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE GINECOLOGIA E OBSTETRICIA: Serviços médicos na área de atuação Ginecologia e Obstetricia.",
-        "dataPublicacao": "2026-11-06T13:32:20",
-        "numeroControlePNCP": "19843929000100-1-000877/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/891/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE GINECOLOGIA E OBSTETRICIA: Serviços médicos na área de atuação Ginecologia e Obstetricia.",
-        "dataPublicacao": "2026-11-06T13:37:57",
-        "numeroControlePNCP": "19843929000100-1-000878/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/892/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE GINECOLOGIA E OBSTETRICIA: Serviços médicos na área de atuação Ginecologia e Obstetricia.",
-        "dataPublicacao": "2026-11-06T13:43:04",
-        "numeroControlePNCP": "19843929000100-1-000879/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/893/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE GINECOLOGIA E OBSTETRICIA: Serviços médicos na área de atuação Ginecologia e Obstetricia.",
-        "dataPublicacao": "2026-11-06T13:47:15",
-        "numeroControlePNCP": "19843929000100-1-000880/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/894/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDO MUNICIPAL DE SAUDE",
-        "uf": "GO",
-        "municipio": "Aragarças",
-        "objeto": "CREDENCIAMENTO DE ESTABELECIMENTOS HOSPITALARES HABILITADOS PARA REALIZAÇÃO DE CIRURGIA DE BARIÁTRICA.",
-        "dataPublicacao": "2026-11-06T13:47:46",
-        "numeroControlePNCP": "10465644000109-1-000160/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDO MUNICIPAL DE SAUDE",
-        "uf": "GO",
-        "municipio": "Aragarças",
-        "objeto": "SOLICITAÇÃO DE CONTRATAÇÃO DE SERVIÇO DE PEDREIRO E AJUDANTE PARA COMPOR A EQUIPE DA SECRETARIA MUNICIPAL DE SAÚDE.",
-        "dataPublicacao": "2026-11-06T13:47:47",
-        "numeroControlePNCP": "10465644000109-1-000161/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE CONCORDIA",
-        "uf": "SC",
-        "municipio": "Concórdia",
-        "objeto": " Contratação de prestadores de serviços artísticos/culturais de espetáculos teatrais, e musicais nos termos do Edital de Credenciamento nº 05/2025 - PMC.",
-        "dataPublicacao": "2026-11-06T13:49:14",
-        "numeroControlePNCP": "83024257000100-1-000514/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T13:51:21",
-        "numeroControlePNCP": "19843929000100-1-000881/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/895/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T13:55:01",
-        "numeroControlePNCP": "19843929000100-1-000882/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/896/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE QUIXERAMOBIM",
-        "uf": "CE",
-        "municipio": "Quixeramobim",
-        "objeto": "LOCAÇÃO DE IMÓVEL DESTINADO A CONCESSÃO DE BENEFÍCIO EVENTUAL (ALUGUEL SOCIAL), PARA ATENDER A FAMÍLIA DE ANA BEATRIZ ARAÚJO DA SILVA, QUE SE ENCONTRA EM SITUAÇÃO DE VULNERABILIDADE SOCIAL, ASSISTIDA PELO CENTRO DE REFERÊNCIA ESPECIALIZADO DE ASSISTENCIA SOCIAL (CREAS), DE INTERESSE DO FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL ? FMAS.\r\n\r\n",
-        "dataPublicacao": "2026-11-06T13:59:03",
-        "numeroControlePNCP": "07744303000168-1-000236/2026",
-        "linkSistemaOrigem": "https://www.governotransparente.com.br/transparencia/14029490/consultarlicitacao?datainfo=MTIwMjMxMDIzMTkyNFBQUA==&clean=false"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDO MUNICIPAL DE SAUDE DE SILVANIA",
-        "uf": "GO",
-        "municipio": "Silvânia",
-        "objeto": "Credenciamento destinado à contratação de profissionais de saúde pessoas físicas e jurídicas, em caráter complementar aos serviços prestados diretamente pela Secretaria Municipal de Saúde de Silvânia.",
-        "dataPublicacao": "2026-11-06T14:00:03",
-        "numeroControlePNCP": "10476288000129-1-000299/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE TEIXEIRA SOARES",
-        "uf": "PR",
-        "municipio": "Teixeira Soares",
-        "objeto": "prestação de serviços socioassistenciais, destinados à execução das atividades do Centro de Convivência e Fortalecimento de Vínculos – SCFV e demais ações socioassistenciais desenvolvidas pela Secretaria Municipal de Assistência Social de Teixeira Soares/PR.",
-        "dataPublicacao": "2026-11-06T14:00:40",
-        "numeroControlePNCP": "75963850000194-1-000098/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE GINECOLOGIA E OBSTETRICIA: Serviços médicos na área de atuação Ginecologia e Obstetricia.",
-        "dataPublicacao": "2026-11-06T14:00:52",
-        "numeroControlePNCP": "19843929000100-1-000883/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/897/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE CHUPINGUAIA",
-        "uf": "RO",
-        "municipio": "Chupinguaia",
-        "objeto": "Contratação de empresa para prestação de serviços médico(clínico geral) conforme previsão contida no edital de chamamento para credenciamento nº 001/2025- - - EDITAL CREDENCIAMETO PRESENCIAL 01-2025 - PJ-SERVI de 11/11/2025 (ID 761680) tendo como base o processo original nº 2235/2025.",
-        "dataPublicacao": "2026-11-06T14:04:49",
-        "numeroControlePNCP": "01587887000129-1-000273/2026",
-        "linkSistemaOrigem": "https://transparencia.chupinguaia.ro.gov.br/novo/LEGISLATIVO/compras-licitacoes/licitacao/2026/6535/3?perPage=10&page=1"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE GINECOLOGIA E OBSTETRICIA: Serviços médicos na área de atuação Ginecologia e Obstetricia.",
-        "dataPublicacao": "2026-11-06T14:05:01",
-        "numeroControlePNCP": "19843929000100-1-000884/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/898/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE GINECOLOGIA E OBSTETRICIA: Serviços médicos na área de atuação Ginecologia e Obstetricia.",
-        "dataPublicacao": "2026-11-06T14:10:45",
-        "numeroControlePNCP": "19843929000100-1-000885/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/899/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
-        "uf": "MG",
-        "municipio": "Belo Horizonte",
-        "objeto": "SERVIÇOS MÉDICOS NA ÁREA DE CLÍNICA MÉDICA: serviços médicos na área de clínica geral em enfermaria, pronto atendimento (Sala de Emergência), plantões internos e Unidade de Terapia Intensiva Adulto;",
-        "dataPublicacao": "2026-11-06T14:18:41",
-        "numeroControlePNCP": "19843929000100-1-000887/2026",
-        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/credenciamentolei14133/consulta/eletronico/visualizar/auxiliares/2026/900/510037"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE JAQUIRANA",
-        "uf": "RS",
-        "municipio": "Jaquirana",
-        "objeto": "Autorização temporária de uso de espaço público para exploração comercial de bebidas e alimentos durante as festividades do 39º Aniversário de Emancipação Político-Administrativa do Município de Jaquirana/RS, nos dias 05 e 06 de dezembro de 2026.",
-        "dataPublicacao": "2026-11-06T14:19:42",
-        "numeroControlePNCP": "92401561000110-1-000121/2026",
-        "linkSistemaOrigem": "https://www.jaquirana.rs.gov.br/licitacoes?texto=004/2026&ano=&type=2183&status=&page=1"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE DIAMANTE DO SUL",
-        "uf": "PR",
-        "municipio": "Diamante do Sul",
-        "objeto": "Contratação de serviços médicos para atendimento presencial na Unidade Básica de Saúde de Diamante do Sul/PR, no horário das 18h às 22h, conforme escala definida pela Secretaria Municipal de Saúde.",
-        "dataPublicacao": "2026-11-06T14:20:06",
-        "numeroControlePNCP": "95595120000195-1-000088/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDO MUNICIPAL DE SAUDE",
-        "uf": "GO",
-        "municipio": "Goianápolis",
-        "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS DE DIREITO PRIVADO, PREFERENCIALMENTE SEM FINS LUCRATIVOS, PARA A PRESTAÇÃO DE SERVIÇOS ESPECIALIZADOS DE SAÚDE CONSISTENTES EM TRATAMENTO ESCLEROSANTE NÃO ESTÉTICO DE VARIZES DOS MEMBROS INFERIORES, NAS MODALIDADES UNILATERAL (SIGTAP 03.09.07.001-5) E BILATERAL (SIGTAP 03.09.07.002-3), EM NÍVEL AMBULATORIAL, DESTINADOS AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE NO MUNICÍPIO DE GOIANÁPOLIS.",
-        "dataPublicacao": "2026-11-06T14:42:39",
-        "numeroControlePNCP": "08832592000110-1-000006/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDO MUNICIPAL DE SAUDE",
-        "uf": "SC",
-        "municipio": "Nova Trento",
-        "objeto": "Credenciamento de pessoas jurídicas especializadas na prestação de serviços de assistência à saúde para atendimento dos\nusuários do Sistema Único de Saúde (SUS) do Município de Nova Trento/SC, abrangendo: atendimento médico clínico geral\npara as Unidades Básicas de Saúde (UBS); consultas médicas em especialidades (Cardiologia, Endocrinologia,\nGinecologia/Obstetrícia, Infectologia, Neurologia, Neuropediatria, Oftalmologia, Ortopedia, Otorrinolaringologia,\nPediatria, Psiquiatria e Vascular) e consultas pré-operatórias; consultas multiprofissionais em Psicologia e Fonoaudiologia;\natendimento odontológico especializado; realização de exames complementares e diagnósticos com laudo\n(ultrassonografias, ecocardiografia, eletroencefalogramas, exames auditivos, endoscopias, colonoscopias, biópsias, entre\noutros); serviços médicos para Plantão de Sobreaviso 24/7 em Obstetrícia, Pediatria e Anestesiologia; e realização de\ncirurgias eletivas e procedimentos conforme a Tabela Catarinense e Tabela Ambulatorial, tudo de acordo com as\nespecificações e quantitativos estabelecidos no Termo de Referência.",
-        "dataPublicacao": "2026-11-06T14:57:22",
-        "numeroControlePNCP": "08858200000191-1-000033/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE PATO BRAGADO",
-        "uf": "PR",
-        "municipio": "Pato Bragado",
-        "objeto": "Prestação de serviços de Exames Laboratoriais para os munícipes do Município de Pato Bragado, coordenada pela Secretaria Municipal de Saúde.",
-        "dataPublicacao": "2026-11-06T15:04:49",
-        "numeroControlePNCP": "95719472000105-1-000212/2026",
-        "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]PsTj5m_juYU4w/6gO1cS_WfNCytqjMpBBJD4c6D2pe6ZorhXNWGMvNVR/9fZMIJlKY4LlnzOzii/huMUj/zAYYi//s4JKNWfwcwgmuNdWk0="
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO CENTRO DE CONTROLE DE ONCOLOGIA",
-        "uf": "AM",
-        "municipio": "Manaus",
-        "objeto": "SERVIÇOS MÉDICOS EM UROLOGIA - FCECON",
-        "dataPublicacao": "2026-11-06T15:07:07",
-        "numeroControlePNCP": "34570820000130-1-000145/2026",
-        "linkSistemaOrigem": "https://www.e-compras.am.gov.br/publico/licitacoes_detalhes.asp?ident=257064"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE ITAGUAJE",
-        "uf": "PR",
-        "municipio": "Itaguajé",
-        "objeto": "Credenciamento de pessoas jurídicas, inclusive microempreendedores individuais (MEI), para a prestação de serviços de apresentação musical ao vivo, com duração mínima de 3 (três) horas por apresentação, incluídos instrumentos musicais e equipamentos próprios de sonorização, destinada à animação das edições da Feira do Produtor e da Feira de Natal do Município de Itaguajé/PR, mediante contratação paralela e não excludente e distribuição da demanda por rodízio, aberto a interessados de qualquer localidade.",
-        "dataPublicacao": "2026-11-06T15:17:15",
-        "numeroControlePNCP": "76970359000153-1-000081/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "CONSORCIO PUBLICO INTERMUNICIPAL DE SAUDE DA AMESC",
-        "uf": "SC",
-        "municipio": "Araranguá",
-        "objeto": "Contratação de profissional especializado em serviço de consulta médica em atenção especializada Psiquiatria, conforme Ofício/SMS/Nº236/2026, nos termos do contrato nº 004/2026 Celebrado entre o FUNDO MUNICIPAL DE SAÚDE DE SÃO JOÃO DO SUL e o CONSÓRCIO PÚBLICO INTERFEDERATIVO DE SAÚDE DA AMESC - CISAMESC e decorrente do EDITAL DE CHAMAMENTO PÚBLICO Nº 001/CISAMESC/2026.",
-        "dataPublicacao": "2026-11-06T15:34:36",
-        "numeroControlePNCP": "01356308000137-1-000076/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE SANTO ESTEVAO",
-        "uf": "BA",
-        "municipio": "Santo Estêvão",
-        "objeto": "Credenciamento de clínicas veterinárias e unidades móveis de esterilização cirúrgica animal (castramóveis) para prestação de serviços médico-veterinários destinados à realização de esterilização cirúrgica (castração) de cães, machos e fêmeas, pertencentes à famílias em situação de vulnerabilidade socioeconômica do Município de Santo Estêvão – BA, conforme condições e exigências estabelecidas neste instrumento e seus anexos.",
-        "dataPublicacao": "2026-11-06T15:49:10",
-        "numeroControlePNCP": "14042667000161-1-000189/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE",
-        "uf": "PR",
-        "municipio": "Pato Branco",
-        "objeto": "Chamamento Público nº 002/2023 - Credenciamento de pessoas jurídicas visando a realização de procedimentos hospitalares e ambulatoriais eletivos.",
-        "dataPublicacao": "2026-11-06T15:49:38",
-        "numeroControlePNCP": "00136858000188-1-000266/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE PARECI NOVO",
-        "uf": "RS",
-        "municipio": "Pareci Novo",
-        "objeto": "CADASTRAMENTO DE INTERESSADOS EM PATROCINAR EVENTO",
-        "dataPublicacao": "2026-11-06T16:05:58",
-        "numeroControlePNCP": "93235950000186-1-000822/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE HORIZONTE",
-        "uf": "CE",
-        "municipio": "Horizonte",
-        "objeto": "CREDENCIAMENTO DE INSTITUIÇÕES FINANCEIRAS PARA PRESTAÇÃO DE SERVIÇOS BANCÁRIOS DE RECOLHIMENTO DE TRIBUTOS E DEMAIS RECEITAS MUNICIPAIS, ATRAVÉS DE DOCUMENTO DE ARRECADAÇÃO MUNICIPAL – DAM, EM PADRÃO FEBRABAN.",
-        "dataPublicacao": "2026-11-06T16:16:57",
-        "numeroControlePNCP": "23555196000186-1-000245/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE NOBRES",
-        "uf": "MT",
-        "municipio": "Nobres",
-        "objeto": "CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS NA PRESTAÇÃO DE SERVIÇOS DE SEGURO VEICULAR, DESTINADOS À COBERTURA DA FROTA DE VEÍCULOS DE PASSEIO, VEÍCULOS UTILITÁRIOS, CAMINHÕES E MAQUINÁRIOS PERTENCENTES A PREFEITURA MUNICIPAL DE NOBRES/MT",
-        "dataPublicacao": "2026-11-06T16:17:29",
-        "numeroControlePNCP": "03424272000107-1-000109/2026",
-        "linkSistemaOrigem": "https://transparencia.nobres.mt.gov.br/prefnobres-mt/licitacoes/licitacao?id=5573"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE CAAPORA",
-        "uf": "PB",
-        "municipio": "Caaporã",
-        "objeto": "[Portal de Compras Públicas] - Credenciamento de pessoas físicas para prestação de serviços de arbitragem de futebol de campo (árbitro central e árbitro assistente) no Campeonato Municipal de Futebol de Campo 2026 - Séries A e B.",
-        "dataPublicacao": "2026-11-06T16:20:48",
-        "numeroControlePNCP": "08865644000154-1-000051/2026",
-        "linkSistemaOrigem": "https://www.portaldecompraspublicas.com.br/processos/PB/Prefeitura-Municipal-de-Caapora-2682/CRED-0004-2026-2026-523664"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "FUNDACAO ESTATAL DE SAUDE DO PANTANAL",
-        "uf": "MS",
-        "municipio": "Coxim",
-        "objeto": "Chamamento público tem como objeto a Contratação de empresa para aquisição de insumos e prestação de serviços de locação de equipamentos automatizados destinado a realização de exames laboratoriais, para atender as necessidades do setor de laboratório da FESP, conforme condições e especificações constantes no edital",
-        "dataPublicacao": "2026-11-06T16:26:30",
-        "numeroControlePNCP": "11285282000137-1-000101/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Manifestação de Interesse",
-        "orgao": "MUNICIPIO DE XIQUE-XIQUE",
-        "uf": "BA",
-        "municipio": "Xique-Xique",
-        "objeto": "Contratação de empresa visando a aquisição de materiais destinados à instalação e manutenção de poços\nartesianos, sob responsabilidade da Secretaria de Manutenção, Conservação e Transportes do Município de Xique-Xique/BA.",
-        "dataPublicacao": "2026-11-06T16:33:22",
-        "numeroControlePNCP": "13880257000127-1-000083/2026",
-        "linkSistemaOrigem": "compras@xiquexique.ba.gov.br"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "CAMARA MUNICIPAL DE ARAPONGA",
-        "uf": "MG",
-        "municipio": "Araponga",
-        "objeto": "1.1.\tConstitui objeto deste Edital o credenciamento de Leiloeiros Oficiais, pessoas físicas e/ou jurídicas, regularmente matriculados perante Junta Comercial do Estado de Minas Gerais e em situação ativa para o exercício da profissão, para eventual contratação destinada à preparação, divulgação, condução e prestação de contas de leilões, em regra na forma eletrônica, de bens móveis inservíveis, passíveis de alienação pertencentes à Câmara Municipal de Araponga/MG.",
-        "dataPublicacao": "2026-11-06T16:34:56",
-        "numeroControlePNCP": "05967206000109-1-000005/2026",
-        "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]eqCKUNx/wg9K8x0wMv0EtP3xeaaVn9Ih782J9R3FZIrgcx_XCh6SGKahdroNvtMf8MYW4VAPiXT1_DEL2Xvco3WsujL0An4x5XDNvPg0I2o="
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE IPIRANGA DO NORTE",
-        "uf": "MT",
-        "municipio": "Ipiranga do Norte",
-        "objeto": "Credenciamento de pessoas jurídicas para a Prestação de Serviços de Torno e Solda para atender a Frota do Municipal de Ipiranga do Norte – MT",
-        "dataPublicacao": "2026-11-06T17:00:09",
-        "numeroControlePNCP": "07209245000172-1-000094/2026",
-        "linkSistemaOrigem": "https://transparencia.agilicloud.com.br/ipiranganorte/licitacoes/licitacao?id=3223"
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "INSTITUTO DE ASSISTENCIA DOS SERVIDORES DE GURUPI - IPASGU",
-        "uf": "TO",
-        "municipio": "Gurupi",
-        "objeto": "SELECAO DE PESSOAS JURIDICAS, INTERESSADAS EM INTEGRAR A REDE DE  PRESTADORES DE SERVICOS NA AREA DE SAUDE, PARA FINS DE ATENDIMENTO AOS USUARIOS DO VIDA+ GURUPI",
-        "dataPublicacao": "2026-11-06T17:40:37",
-        "numeroControlePNCP": "37344611000167-1-000014/2026",
-        "linkSistemaOrigem": null
-      },
-      {
-        "modalidade": "Credenciamento",
-        "orgao": "SECRETARIA DE ADMINISTRACAO",
-        "uf": "PE",
-        "municipio": "Afogados da Ingazeira",
-        "objeto": "Aquisição de Credenciamento para eventual prestação de serviços de saúde mental, compreendendo atendimentos psicológicos e consultas psiquiátricas, destinados aos policiais militares, bombeiros militares e policiais civis do Estado de Pernambuco.",
-        "dataPublicacao": "2026-11-06T18:18:20",
-        "numeroControlePNCP": "10572022000180-1-000728/2026",
-        "linkSistemaOrigem": "https://credencia.pe.gov.br/editais/43/detalhamento"
       },
       {
         "modalidade": "Credenciamento",
@@ -18859,6 +17739,226 @@
         "dataPublicacao": "2026-12-05T20:08:51",
         "numeroControlePNCP": "18244376000107-1-000238/2026",
         "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SERRA NEGRA DO NORTE",
+        "uf": "RN",
+        "municipio": "Serra Negra do Norte",
+        "objeto": "CREDENCIAMENTO DE PESSOAS FÍSICAS PARA A PRESTAÇÃO DE SERVIÇOS DE SONORIZAÇÃO, COMPREENDENDO A DISPONIBILIZAÇÃO/LOCAÇÃO DE EQUIPAMENTOS DE ÁUDIO, TRANSPORTE, MONTAGEM, INSTALAÇÃO, TESTES, OPERAÇÃO TÉCNICA, DESMONTAGEM E DEMAIS SERVIÇOS ACESSÓRIOS NECESSÁRIOS AO ATENDIMENTO, SOB DEMANDA, DE EVENTOS INSTITUCIONAIS, CULTURAIS, COMUNITÁRIOS, ESPORTIVOS E DEMAIS ATIVIDADES PROMOVIDAS OU APOIADAS PELO MUNICÍPIO DE SERRA NEGRA DO NORTE/RN.",
+        "dataPublicacao": "2026-12-07T07:28:32",
+        "numeroControlePNCP": "08096372000175-1-000105/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE POMERODE",
+        "uf": "SC",
+        "municipio": "Pomerode",
+        "objeto": "VIA SISTEMA CONTRATA +BRASIL SERVIÇOS DE MONTAGEM, INSTALAÇÃO E DESMONTAGEM DAS ESTRUTURAS E INSTALAÇÕES ELÉTRICAS TEMPORÁRIAS NECESSÁRIAS À REALIZAÇÃO DA 42ª FESTA POMERANA, NO PERÍODO DE 13 A 24 DE JANEIRO DE 2027, NO PARQUE MUNICIPAL DE EVENTOS DE POMERODE/SC.",
+        "dataPublicacao": "2026-12-07T08:15:21",
+        "numeroControlePNCP": "83102251000104-1-000514/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE POMERODE",
+        "uf": "SC",
+        "municipio": "Pomerode",
+        "objeto": "CONTRATAÇÃO VIA SISTEMA CONTRATA MAIS BRASIL DE SERVIÇO EM REGIME DE PLANTÃO DURANTE TODO O PERÍODO DE REALIZAÇÃO DA 42ª FESTA POMERANA, DE 13 A 24 DE JANEIRO DE 2027, NO PARQUE MUNICIPAL DE EVENTOS DE POMERODE/SC.",
+        "dataPublicacao": "2026-12-07T08:22:20",
+        "numeroControlePNCP": "83102251000104-1-000515/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNICIPAL DE SAUDE",
+        "uf": "TO",
+        "municipio": "Tocantinópolis",
+        "objeto": "CREDENCIAMENTO de empresas especializadas na realização de serviços de exames ultrassonográficos variados e eco-doppler, com fornecimento ou com a uitilização de equipamento, para fins de diagnóstico e prognóstico, prevenção e estabelecimento de riscos para inúmeras doenças, bem como definição de tratamentos personalizados, prestando-os dentro dos padrões de qualidade, a serem realizados no Município de Tocantinópolis - TO, na Sala do Atendimento Especializado.",
+        "dataPublicacao": "2026-12-07T08:25:12",
+        "numeroControlePNCP": "11266993000164-1-000038/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNICIPAL DE SAUDE",
+        "uf": "MS",
+        "municipio": "Brasilândia",
+        "objeto": "Credenciamento de empresas para prestação de serviços especializados em Angiologia e Cirurgia Vascular, compreendendo consultas médicas, ultrassonografia com Doppler e tratamento esclerosante não estético de varizes dos membros inferiores por meio da Secretaria Municipal de Saúde",
+        "dataPublicacao": "2026-12-07T08:28:43",
+        "numeroControlePNCP": "10411736000106-1-000030/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE POMERODE",
+        "uf": "SC",
+        "municipio": "Pomerode",
+        "objeto": "CONTRATAÇÃO VIA SISTEMA CONTRATA MAIS BRASIL DE  SERVIÇO PARA FABRICAÇÃO E INSTALAÇÃO DE DUAS PORTAS DE MADEIRA NO PARQUE MUNICIPAL DE EVENTOS DE POMERODE/SC, VISANDO ATENDER ÀS NECESSIDADES DE INFRAESTRUTURA DA 42ª FESTA POMERANA.",
+        "dataPublicacao": "2026-12-07T08:31:50",
+        "numeroControlePNCP": "83102251000104-1-000516/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "SERVICO AUTONOMO MUNICIPAL DE AGUA E ESGOTO",
+        "uf": "SC",
+        "municipio": "Brusque",
+        "objeto": "CONTRATAÇÃO DE INSTUTIÇÕES FINANCEIRAS PARA SERVIÇO DE ARRECADAÇÃO DE FATURAS DO SAMAE",
+        "dataPublicacao": "2026-12-07T08:32:29",
+        "numeroControlePNCP": "82985003000196-1-000138/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SAO JOSE DO RIO CLARO",
+        "uf": "MT",
+        "municipio": "São José do Rio Claro",
+        "objeto": "CONTRATAÇÃO DE LEILOEIROS OFICIAIS PARA REALIZAÇÃO DE LEILÕES PÚBLICOS DE BENS INSERVÍVEIS DA PREFEITURA MUNICIPAL DE SÃO JOSÉ DO RIO CLARO-MT.",
+        "dataPublicacao": "2026-12-07T08:54:41",
+        "numeroControlePNCP": "15024037000127-1-000113/2026",
+        "linkSistemaOrigem": "https://www.gp.srv.br/transparencia_saojosedorioclaro/servlet/licitacoes_v2?1"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE MARAU",
+        "uf": "RS",
+        "municipio": "Marau",
+        "objeto": "Aquisição de gêneros alimentícios provenientes da Agricultura Familiar e do Empreendedor Familiar Rural ou de suas organizações, destinados à alimentação escolar da Rede Municipal de Ensino, no âmbito do Programa Nacional de Alimentação Escolar – PNAE.",
+        "dataPublicacao": "2026-12-07T08:56:27",
+        "numeroControlePNCP": "87599122000124-1-000241/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE NINHEIRA",
+        "uf": "MG",
+        "municipio": "Ninheira",
+        "objeto": "CREDENCIAMENTO DE PRESTAÇÃO DE SERVIÇOS DE LEILOEIRO OFICIAL PARA ALIENAÇÃO DE BENS INSERVÍVEIS DO MUNICÍPIO, PARA ATENDER A SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO E FAZENDA.",
+        "dataPublicacao": "2026-12-07T08:58:47",
+        "numeroControlePNCP": "01612495000172-1-000311/2026",
+        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/121405"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE GRAVATAL",
+        "uf": "SC",
+        "municipio": "Gravatal",
+        "objeto": "Contratação de empresa especializada na execução de serviços de construção, manutenção e reparo de bocas de lobo e passagens de água, contemplando o conserto de 11 (onze) bocas de lobo localizadas na Rua Elidia Amorim, no Bairro Bela Vista, no Município de Gravatal/SC, visando garantir o adequado escoamento das águas pluviais, prevenir alagamentos, evitar danos à infraestrutura urbana e proporcionar melhores condições de segurança e mobilidade aos moradores e usuários da via.",
+        "dataPublicacao": "2026-12-07T09:02:35",
+        "numeroControlePNCP": "82926569000147-1-000210/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE JANAUBA",
+        "uf": "MG",
+        "municipio": "Janaúba",
+        "objeto": "Contratação de empresas especializadas para a prestação de serviços de realização de exames de análises clínicas, anatomopatológicos e citopatológicos, conforme procedimentos, códigos, valores e parâmetros estabelecidos na Tabela de Procedimentos do Sistema Único de Saúde SUS, observadas as quantidades estimadas, especificações técnicas, requisitos de qualidade e demais condições estabelecidas neste Termo de Referência, visando garantir a continuidade e a integralidade da assistência à saúde o",
+        "dataPublicacao": "2026-12-07T09:07:49",
+        "numeroControlePNCP": "18017392000167-1-000192/2026",
+        "linkSistemaOrigem": "https://janauba.mg.gov.br/transparencia/licitacoes"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SAO JOSE DA LAPA",
+        "uf": "MG",
+        "municipio": "São José da Lapa",
+        "objeto": "CONTRATAÇÃO DE OFICINEIROS PARA AS OFICINAS REALIZADOS NAS REPARTIÇÕES DA SECRETARIA DE DESENVOLVIMENTO SOCIAL ",
+        "dataPublicacao": "2026-12-07T09:09:44",
+        "numeroControlePNCP": "42774281000180-1-000063/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SAO JOSE DA LAPA",
+        "uf": "MG",
+        "municipio": "São José da Lapa",
+        "objeto": "O PROGRAMA CIDADE ATIVA, CRIADO POR MEIO DA LEI MUNICIPAL Nº. 911/2017 E REGULAMENTADO PELO DECRETO MUNICIPAL NO 1982/2021, VISA PRINCIPALMENTE INCENTIVAR E FACILITAR A CONTRATAÇÃO DE ARTISTAS E ENTIDADES CULTURAIS LAPENSES, PARA EVENTOS CULTURAIS E ARTÍSTICOS DE NOSSO MUNICÍPIO, COM O INTUITO DE VALORIZAR E FOMENTAR A CULTURA LOCAL.",
+        "dataPublicacao": "2026-12-07T09:12:52",
+        "numeroControlePNCP": "42774281000180-1-000064/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SAO JOSE DA LAPA",
+        "uf": "MG",
+        "municipio": "São José da Lapa",
+        "objeto": "CREDENCIAMENTO DE LEILOEIROS OFICIAIS PARA A ALIENAÇÃO DE BENS MÓVEIS, IMÓVEIS, VEÍCULOS, MÁQUINAS E BENS INSERVÍVEIS OU OCIOSOS DE PROPRIEDADE, INCLUINDO TODOS OS ATOS NECESSÁRIOS À ORGANIZAÇÃO DO CERTAME, DISPOSIÇÃO DOS LOTES, DIVULGAÇÃO, VISITAÇÃO, REALIZAÇÃO DO LEILÃO, PRESTAÇÃO DE CONTAS, E ENTREGA DOS BENS",
+        "dataPublicacao": "2026-12-07T09:16:09",
+        "numeroControlePNCP": "42774281000180-1-000065/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE ROCHEDO DE MINAS",
+        "uf": "MG",
+        "municipio": "Rochedo de Minas",
+        "objeto": "[Portal de Compras Públicas] - Credenciamento para futura e eventual aquisição de materiais de construção.",
+        "dataPublicacao": "2026-12-07T09:16:54",
+        "numeroControlePNCP": "18558080000160-1-000074/2026",
+        "linkSistemaOrigem": "https://www.portaldecompraspublicas.com.br/processos/MG/Prefeitura-Municipal-de-Rochedo-de-Minas-4894/CRED-87-2026-2026-529207"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNICIPAL DE SAUDE DE GOIANDIRA",
+        "uf": "GO",
+        "municipio": "Goiandira",
+        "objeto": "SOLICITAÇÃO DE ABERTURA DE CREDENCIAMENTO, REFERENTE A CONTRATAÇÃO DE PROFISSIONAIS VINCULADOS AO FUNDO MUNICIPAL DE SAÚDE PARA PRESTAÇÃO DE SERVIÇO NO MUNICÍPIO, PARA MANUTENÇÃO DAS ATIVIDADES DA SECRETARIA MUNCIPAL DE SAUDE DE GOIANDIRA.",
+        "dataPublicacao": "2026-12-07T09:34:59",
+        "numeroControlePNCP": "06129491000151-1-000154/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SAO JOSE DA LAPA",
+        "uf": "MG",
+        "municipio": "São José da Lapa",
+        "objeto": "CREDENCIAMENTO DE EMPRESAS E PROFISSIONAIS ESPECIALIZADOS EM AVALIAÇÃO DE BENS IMÓVEIS URBANOS E RURAIS, COMPREENDENDO APARTAMENTOS, CASAS, TERRENOS, LOJAS, SALAS E GALPÕES, COM ELABORAÇÃO DE LAUDO DE AVALIAÇÃO, QUER PARA LOCAÇÃO, PARA ALIENAÇÃO, VENDA, COMPRA E DESAPROPRIAÇÃO PELO MUNICÍPIO DE SÃO JOSÉ DA LAPA, BEM COMO PARA INSTRUÇÃO DE PROCESSO DE QUESTIONAMENTO DOS VALORES DE TRIBUTOS MUNICIPAIS, USANDO VALORES E MÉTODOS DE ACORDO COM A LEGISLAÇÃO VIGENTE DA ABNT NBR 14.653 E SEUS SUBTÓPICOS",
+        "dataPublicacao": "2026-12-07T09:36:06",
+        "numeroControlePNCP": "42774281000180-1-000076/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SANTA MARIA",
+        "uf": "RS",
+        "municipio": "Santa Maria",
+        "objeto": "Credenciamento de serviços de hotéis destinados à hospedagem de pessoas idosas em vulnerabilidade social, vitimas de violência, em atendimento pelos serviços de proteção do município, em horário de plantão, fora do horário de atendimento da Secretaria de Município de Desenvolvimento Social, que necessitem de acolhimento emergencial, bem como para pessoas que estejam desalojadas ou desabrigadas em caso de calamidade pública, quando não seja viável o acolhimento em alojamento\nou abrigos temporário",
+        "dataPublicacao": "2026-12-07T09:41:37",
+        "numeroControlePNCP": "88488366000100-1-000502/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE QUATRO BARRAS",
+        "uf": "PR",
+        "municipio": "Quatro Barras",
+        "objeto": "Credenciamento de pessoa jurídica especializada para prestação de serviço de atendimento terapêutico individualizado baseado no método ABA (Análise do Comportamento Aplicada) para crianças e adolescentes com Transtorno do Espectro Autista (TEA) e/ou outras Neurodiversidades, residentes no Município de Quatro Barras, conforme especificações contidas no Termo de Referências (Anexo 01) e no Estudo Técnico Preliminar (Anexo 02) do referido Edital.",
+        "dataPublicacao": "2026-12-07T09:47:27",
+        "numeroControlePNCP": "76105568000139-1-000244/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE ITANHOMI",
+        "uf": "MG",
+        "municipio": "Itanhomi",
+        "objeto": "[LICITANET] - Credenciamento de empresa especializada para prestação de serviços de borracharia, consistente do reparo (remendo), troca, montagem, desmontagem, manchão e vulcanização de pneus dos veículos da frota municipal.",
+        "dataPublicacao": "2026-12-07T10:01:55",
+        "numeroControlePNCP": "18493239000106-1-000040/2026",
+        "linkSistemaOrigem": "https://licitanet.com.br/sessao/210427"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO CENTRO LESTE",
+        "uf": "MG",
+        "municipio": "Itabira",
+        "objeto": "Credenciamento de pessoas físicas ou jurídicas para a prestação de serviços de \ntransporte individual de passageiros, por meio de táxi urbano, destinados ao \ndeslocamento das colaboradoras do Consórcio Intermunicipal de Saúde Centro \nLeste – CISCEL até suas respectivas residências, ao término do expediente noturno, \nconforme a necessidade da Administração, mediante solicitação prévia e observadas \nas condições, especificações e exigências estabelecidas neste Termo de Referência e \nseus anexos .",
+        "dataPublicacao": "2026-12-07T10:06:22",
+        "numeroControlePNCP": "01921228000187-1-000023/2026",
+        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/121386"
       }
     ],
     "erros": []
