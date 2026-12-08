@@ -1,6 +1,6 @@
 {
   "transferegov": {
-    "geradoEm": "2026-12-07",
+    "geradoEm": "2026-12-08",
     "municipio": "Junqueirópolis",
     "ibge": 3526001,
     "totalProgramasAbertos": 0,
@@ -82,13 +82,13 @@
     ]
   },
   "pncp": {
-    "geradoEm": "2026-12-07",
+    "geradoEm": "2026-12-08",
     "janelaDias": 30,
     "modalidadesConsultadas": [
       "Manifestação de Interesse",
       "Credenciamento"
     ],
-    "totalAvisos": 1787,
+    "totalAvisos": 1935,
     "avisos": [
       {
         "modalidade": "Credenciamento",
@@ -1902,16 +1902,6 @@
       },
       {
         "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE PARAISO",
-        "uf": "SP",
-        "municipio": "Paraíso",
-        "objeto": "CREDENCIAMENTO DE FORNECEDORES PARA FORNECIMENTO DE GASOLINA COMUM, ETANOL, DIESEL S10 E DIESEL COMUM, PARA ATENDER A FROTA DE VEÍCULOS E MÁQUINAS DO MUNICÍPIO DE PARAÍSO.",
-        "dataPublicacao": "2026-11-27T12:34:19",
-        "numeroControlePNCP": "45127248000156-1-000008/2026",
-        "linkSistemaOrigem": "https://www.paraiso.sp.gov.br/licitacoes/2026/aquisicao-de-combustiveis-7"
-      },
-      {
-        "modalidade": "Credenciamento",
         "orgao": "FUNDACAO CULTURAL CASSIANO RICARDO",
         "uf": "SP",
         "municipio": "São José dos Campos",
@@ -2645,7 +2635,7 @@
         "orgao": "MUNICIPIO DE SAO CARLOS",
         "uf": "SP",
         "municipio": "São Carlos",
-        "objeto": "Contratação do proponente FERNANDO JOSE OLIVEIRA , para apresentação do Zé Fernando Show,, selecionado e classificado no Edital do Chamamento Público 01/2025, para seleção de artistas, duplas e trios, e grupos artísticos, a ser realizada no evento ¨FESTA DO MILHO¨ que será realizado dia 06 de março de 2027 a partir das 18hs, na Rua Santa Eudóxia, n.0 43 — Distrito de Santa Eudóxia — Paróquia de Santa Eudóxia. Emenda Parlamentar 206/2026 do Vereador Sérgio Rocha Protocolo 9988/25- R$ 1.500,00. Dados Bancários: Conta: 114.899- 0 (código 526) agencia: 0295-x.\r\n",
+        "objeto": "Contratação do proponente FERNANDO JOSE OLIVEIRA , para apresentação do Zé Fernando Show,, selecionado e classificado no Edital do Chamamento Público 01/2025, para seleção de artistas, duplas e trios, e grupos artísticos, a ser realizada no evento ¨FESTA DO MILHO¨ que será realizado dia 06 de março de 2027 a partir das 18hs, na Rua Santa Eudóxia, n.0 43 — Distrito de Santa Eudóxia — Paróquia de Santa Eudóxia. Emenda Parlamentar 206/2026 do Vereador Sérgio Rocha Protocolo 9988/25- R$ 1.500,00. Dados Bancário",
         "dataPublicacao": "2026-12-04T15:42:23",
         "numeroControlePNCP": "45358249000101-1-001264/2026",
         "linkSistemaOrigem": null
@@ -2655,7 +2645,7 @@
         "orgao": "MUNICIPIO DE SAO CARLOS",
         "uf": "SP",
         "municipio": "São Carlos",
-        "objeto": "Contratação do proponente GABRIEL REZENDE ROJAS DIAS, para apresentação do cantor Gabriel Dias, selecionado e classificado no Edital do Chamamento Público 01/2025, para seleção de artistas, duplas e trios, e grupos artísticos, , a ser realizada no evento ¨FESTA DO MILHO¨ que será realizado dia 06 de março de 2027 a partir das 18hs, na Rua Santa Eudóxia, n.0 43 — Distrito de Santa Eudóxia — Paróquia de Santa Eudóxia. Emenda Parlamentar 206/2026 do Vereador Sérgio Rocha Protocolo 9988/25- R$ 1.500,00. Dados Bancários: Conta: 114.899- 0 (código 526) agencia: 0295-x.",
+        "objeto": "Contratação do proponente GABRIEL REZENDE ROJAS DIAS, para apresentação do cantor Gabriel Dias, selecionado e classificado no Edital do Chamamento Público 01/2025, para seleção de artistas, duplas e trios, e grupos artísticos, , a ser realizada no evento ¨FESTA DO MILHO¨ que será realizado dia 06 de março de 2027 a partir das 18hs, na Rua Santa Eudóxia, n.0 43 — Distrito de Santa Eudóxia — Paróquia de Santa Eudóxia. Emenda Parlamentar 206/2026 do Vereador Sérgio Rocha Protocolo 9988/25- R$ 1.500,00. Dados B",
         "dataPublicacao": "2026-12-04T15:44:45",
         "numeroControlePNCP": "45358249000101-1-001265/2026",
         "linkSistemaOrigem": null
@@ -2685,7 +2675,7 @@
         "orgao": "MUNICIPIO DE SAO CARLOS",
         "uf": "SP",
         "municipio": "São Carlos",
-        "objeto": "Contratação do proponente Gustavo Henrique Silva Cesário , para apresentação do Gustavo Vallin,, selecionado e classificado no Edital do Chamamento Público 01/2025, para seleção de artistas, duplas e trios, e grupos artísticos,  a ser realizada no evento ¨FESTA DO MILHO¨ que será realizado dia 07 de março de 2027 a partir das 18hs, na Rua Santa Eudóxia, n.0 43 — Distrito de Santa Eudóxia — Paróquia de Santa Eudóxia. Emenda Parlamentar 206/2026 do Vereador Sérgio Rocha Protocolo 9988/25- R$ 1.500,00. Dados Bancários: Conta: 114.899- 0 (código 526) agencia: 0295-x.",
+        "objeto": "Contratação do proponente Gustavo Henrique Silva Cesário , para apresentação do Gustavo Vallin,, selecionado e classificado no Edital do Chamamento Público 01/2025, para seleção de artistas, duplas e trios, e grupos artísticos,  a ser realizada no evento ¨FESTA DO MILHO¨ que será realizado dia 07 de março de 2027 a partir das 18hs, na Rua Santa Eudóxia, n.0 43 — Distrito de Santa Eudóxia — Paróquia de Santa Eudóxia. Emenda Parlamentar 206/2026 do Vereador Sérgio Rocha Protocolo 9988/25- R$ 1.500,00. Dados B",
         "dataPublicacao": "2026-12-04T15:58:17",
         "numeroControlePNCP": "45358249000101-1-001267/2026",
         "linkSistemaOrigem": null
@@ -2758,6 +2748,106 @@
         "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS ESPECIALIZADAS NA PRESTAÇÃO DE SERVIÇOS DE FONOTERAPIA AMBULATORIAL, POR SESSÃO, DESTINADOS AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE - SUS ENCAMINHADOS PELA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE BROTAS/SP.",
         "dataPublicacao": "2026-12-07T09:33:20",
         "numeroControlePNCP": "46362927000172-1-000909/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE MONTE ALEGRE DO SUL",
+        "uf": "SP",
+        "municipio": "Monte Alegre do Sul",
+        "objeto": "Credenciamento de pessoas jurídicas para o fornecimento parcelado de combustíveis automotivos e ARLA 32, destinados ao abastecimento de veículos, máquinas e equipamentos utilizados pela Administração Municipal.",
+        "dataPublicacao": "2026-12-07T13:31:57",
+        "numeroControlePNCP": "52846144000167-1-000010/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "SAO PAULO SECRETARIA DA ADMINISTRACAO PENITENCIARIA",
+        "uf": "SP",
+        "municipio": "São Vicente",
+        "objeto": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS (CAFE/LEITE/BANANA) - COM ENTREGA PARCELADA, PARA O PERÍODO DE JANEIRO A ABRIL 2027 - ATRAVÉS DO PPAIS",
+        "dataPublicacao": "2026-12-07T13:42:50",
+        "numeroControlePNCP": "96291141000180-1-008504/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE ILHABELA",
+        "uf": "SP",
+        "municipio": "Ilhabela",
+        "objeto": "Credenciamento de músicos, grupos musicais e DJs.",
+        "dataPublicacao": "2026-12-07T14:04:05",
+        "numeroControlePNCP": "46482865000132-1-000413/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE JAGUARIUNA",
+        "uf": "SP",
+        "municipio": "Jaguariúna",
+        "objeto": "CH007/2026 - Credenciamento de instituições financeiras autorizadas a funcionar pelo Banco Central do Brasil para concessão de empréstimos consignados aos servidores públicos municipais ativos, empregados públicos, ocupantes de cargos em comissão e agentes políticos do Município de Jaguariúna/SP, mediante consignação em folha de pagamento.\r\n",
+        "dataPublicacao": "2026-12-07T14:35:16",
+        "numeroControlePNCP": "46410866000171-1-001055/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE PARAISO",
+        "uf": "SP",
+        "municipio": "Paraíso",
+        "objeto": "CREDENCIAMENTO DE FORNECEDORES PARA FORNECIMENTO DE GASOLINA COMUM, ETANOL, DIESEL S10 E DIESEL COMUM, PARA ATENDER A FROTA DE VEÍCULOS E MÁQUINAS DO MUNICÍPIO DE PARAÍSO.",
+        "dataPublicacao": "2026-12-07T14:41:39",
+        "numeroControlePNCP": "45127248000156-1-000011/2026",
+        "linkSistemaOrigem": "https://www.paraiso.sp.gov.br/licitacoes/2026/aquisicao-de-combustiveis-7"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE TUPA",
+        "uf": "SP",
+        "municipio": "Tupã",
+        "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE ALIMENTAÇÃO (ALMOÇO E JANTAR) DESTINADOS AOS ATLETAS, TÉCNICOS, DIRIGENTES MUNICIPAIS, ÁRBITROS E PESSOAL DE APOIO MUNICIPAL DURANTE A REALIZAÇÃO DA FINAL ESTADUAL DOS 28º JOGOS DA MELHOR IDADE (JOMI 2026), A SER SEDIADA PELO MUNICÍPIO DE TUPÃ/SP, NO PERÍODO DE 11 A 16 DE DEZEMBRO DE 2026, VINCULADO AO CONVÊNIO Nº 634/2026",
+        "dataPublicacao": "2026-12-07T16:57:56",
+        "numeroControlePNCP": "44573087000161-1-000367/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE TUPA",
+        "uf": "SP",
+        "municipio": "Tupã",
+        "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE ALIMENTAÇÃO (CAFÉ DA MANHÃ E CEIA NOTURNA) DESTINADOS AOS ATLETAS, TÉCNICOS, DIRIGENTES MUNICIPAIS, ÁRBITROS E PESSOAL DE APOIO MUNICIPAL DURANTE A REALIZAÇÃO DA FINAL ESTADUAL DOS 28º JOGOS DA MELHOR IDADE (JOMI 2026), A SER SEDIADA PELO MUNICÍPIO DE TUPÃ/SP, NO PERÍODO DE 11 A 16 DE DEZEMBRO DE 2026, VINCULADO AO CONVÊNIO Nº 634/2026",
+        "dataPublicacao": "2026-12-07T17:12:47",
+        "numeroControlePNCP": "44573087000161-1-000368/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDACAO CULTURAL CASSIANO RICARDO",
+        "uf": "SP",
+        "municipio": "São José dos Campos",
+        "objeto": "Credenciamento 009/Edital nº 008/FCCR/2024 - TAP da Longevidade",
+        "dataPublicacao": "2026-12-08T08:19:08",
+        "numeroControlePNCP": "45395704000149-1-000711/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "SAO PAULO SECRETARIA DA ADMINISTRACAO PENITENCIARIA",
+        "uf": "SP",
+        "municipio": "Jardinópolis",
+        "objeto": "GENEROS ALIMENTICIOS PERECÍVEIS - LEITE - PPAIS",
+        "dataPublicacao": "2026-12-08T08:24:51",
+        "numeroControlePNCP": "96291141000180-1-000207/2027",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDACAO CULTURAL CASSIANO RICARDO",
+        "uf": "SP",
+        "municipio": "São José dos Campos",
+        "objeto": "CONVOCATÓRIA 051/2026 - no CREDENCIAMENTO 002/EDITAL Nº007/FCCR/2023, PRESTAÇÃO DE SERVIÇOS TÉCNICOS E DE PRODUÇÃO PARA EVENTOS CULTURAIS E ARTÍSTICOS\r\n",
+        "dataPublicacao": "2026-12-08T09:18:05",
+        "numeroControlePNCP": "45395704000149-1-000712/2026",
         "linkSistemaOrigem": null
       },
       {
@@ -16332,16 +16422,6 @@
       },
       {
         "modalidade": "Credenciamento",
-        "orgao": "MUNICIPIO DE TRES CORACOES",
-        "uf": "MG",
-        "municipio": "Três Corações",
-        "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS DE PLANTÃO DE 12H, NA UBS / ESF TRIÂNGULO, SITUADA NA RUA LUCIANO ANDRADE PEIXOTO, Nº 291, BAIRRO TRIÂNGULO, EM TRÊS CORAÇÕES - MG OU EM OUTRO(S) LOCAL(IS) DEFINIDO(S) PELA SECRETARIA MUNICIPAL DE SAÚDE, PARA ATENDIMENTO AOS PACIENTES CLASSIFICADOS COMO FICHA VERDE CONFORME O PROTOCOLO DE MANCHESTER.",
-        "dataPublicacao": "2026-12-03T10:31:20",
-        "numeroControlePNCP": "17955535000119-1-000342/2026",
-        "linkSistemaOrigem": ""
-      },
-      {
-        "modalidade": "Credenciamento",
         "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE PARANA CENTRO",
         "uf": "PR",
         "municipio": "Pitanga",
@@ -17585,7 +17665,7 @@
         "orgao": "MUNICIPIO DE CORONEL FABRICIANO",
         "uf": "MG",
         "municipio": "Coronel Fabriciano",
-        "objeto": "Cedenciamento de pessoas jurídicas especializadas na prestação de serviços médicos, para disponibilização de profissional médico habilitado para atuação como Responsável Técnico no Posto Avançado de Coleta Externa (PACE) – Hemominas, no Município de Coronel Fabriciano/MG, visando atender às necessidades da Secretaria de Governança da Saúde, conforme condições, critérios e exigências estabelecidos em normativas sanitárias aplicáveis, tendo como fonte de receita, Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal, Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual e Recurso não Vinculados de Impostos.",
+        "objeto": "Credenciamento de pessoas jurídicas especializadas na prestação de serviços médicos, para disponibilização de profissional médico habilitado para atuação como Responsável Técnico no Posto Avançado de Coleta Externa (PACE) – Hemominas, no Município de Coronel Fabriciano/MG, visando atender às necessidades da Secretaria de Governança da Saúde, conforme condições, critérios e exigências estabelecidos em normativas sanitárias aplicáveis, tendo como fonte de receita, Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal, Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual e Recurso não Vinculados de Impostos.",
         "dataPublicacao": "2026-12-04T14:18:09",
         "numeroControlePNCP": "19875046000182-1-000173/2026",
         "linkSistemaOrigem": "https://app2.ammlicita.org.br/pesquisa/121013"
@@ -17959,6 +18039,1406 @@
         "dataPublicacao": "2026-12-07T10:06:22",
         "numeroControlePNCP": "01921228000187-1-000023/2026",
         "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/121386"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE BRITANIA",
+        "uf": "GO",
+        "municipio": "Britânia",
+        "objeto": "Credenciamento de pessoas jurídicas para o fornecimento de peças e componentes novos, genuínos ou originais, e execução de serviços de manutenção mecânica preventiva e corretiva da frota de veículos e máquinas pertencentes ao Município de Britânia – Goiás.",
+        "dataPublicacao": "2026-12-07T10:42:24",
+        "numeroControlePNCP": "02296325000199-1-000359/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE BREJO DO CRUZ",
+        "uf": "PB",
+        "municipio": "Brejo do Cruz",
+        "objeto": "[Portal de Compras Públicas] - CREDENCIAMENTO PARA PRESTAÇÃO DE SERVIÇOS DE FRETE DE VANS, CAMINHÃO E CAMINHONETE, VISANDO ATENDER ÀS NECESSIDADES DO MUNICÍPIO DE BREJO DO CRUZ – PB",
+        "dataPublicacao": "2026-12-07T10:57:01",
+        "numeroControlePNCP": "08767154000115-1-000088/2026",
+        "linkSistemaOrigem": "https://www.portaldecompraspublicas.com.br/processos/PB/Prefeitura-Municipal-de-Brejo-do-Cruz-1797/CRED-00004-2026-2026-530524"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE ARABUTA",
+        "uf": "SC",
+        "municipio": "Arabutã",
+        "objeto": "MÃO DE OBRA DE PEDREIRO  AJUDANTE DE PEDREIRO ENCANADOR PINTOR E CARPINTEIRO PARA UTILIZAÇÃO NA MANUTENÇÃO DOS PREDIOS E OBRAS  DA PREFGEITURA MUNICIPAL DURANTE O ANO  2026: Ratificação do EDITAL DE CREDENCIAMENTO 02/2026, sem caráter de exclusividade, PRESTAÇÃO DE SERVIÇOS ESPECIALIZADOS EM PINTURA, PEDREIRO, CARPINTEIRO e ENCANADOR, de acordo com o artigo 37 da Constituição Federal de 1.988, em conformidade com a Lei Federal n.º 14.133/2021.",
+        "dataPublicacao": "2026-12-07T11:03:59",
+        "numeroControlePNCP": "95995221000153-1-000148/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SAO JOSE DO EGITO",
+        "uf": "PE",
+        "municipio": "São José do Egito",
+        "objeto": "[Portal de Compras Públicas] - Contratação de Empresa Especializada para prestação de serviços de Fornecimento de Alimentação, Buffet e Confeitaria, por período de 12 (doze) meses, visando atender a Secretaria Municipal de Educação de São José do Egito/PE.",
+        "dataPublicacao": "2026-12-07T11:22:38",
+        "numeroControlePNCP": "11354180000126-1-000162/2026",
+        "linkSistemaOrigem": "https://www.portaldecompraspublicas.com.br/processos/PE/Prefeitura-Municipal-de-Sao-Jose-do-Egito-4919/CRED-024-2026-2026-530538"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE ALVORADA DO SUL",
+        "uf": "PR",
+        "municipio": "Alvorada do Sul",
+        "objeto": "Credenciamento de pessoas jurídicas para o fornecimento de materiais de construção, elétricos, hidráulicos, serralheria, pintura, acabamento, ferramentas e insumos correlatos, para manutenção predial e à conservação de logradouros públicos, em atendimento às diversas Secretarias Municipais de Alvorada do Sul-PR. ",
+        "dataPublicacao": "2026-12-07T11:26:09",
+        "numeroControlePNCP": "75132860000188-1-000108/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE AMPARO",
+        "uf": "PB",
+        "municipio": "Amparo",
+        "objeto": "[Portal de Compras Públicas] - Contratação de Profissional e/ou Empresa Especializada para prestação de serviços de Locação de Caminhão, por período de 12 (doze) meses, visando atender a Secretaria Municipal de Obras e InfraEstrutura de Amparo/PB",
+        "dataPublicacao": "2026-12-07T11:26:37",
+        "numeroControlePNCP": "01612473000102-1-000045/2026",
+        "linkSistemaOrigem": "https://www.portaldecompraspublicas.com.br/processos/PB/Prefeitura-Municipal-de-Amparo-1590/CRED-011-2026-2026-530550"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDACAO HOSPITALAR DO ESTADO DE MINAS GERAIS",
+        "uf": "MG",
+        "municipio": "Bambuí",
+        "objeto": "PUBLICAÇÃO DA RETIFICAÇÃO DO EDITAL 06/2024",
+        "dataPublicacao": "2026-12-07T11:26:41",
+        "numeroControlePNCP": "19843929000100-1-000992/2026",
+        "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/presencial/visualizar/auxiliares/2026/110/521009"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNICIPAL DE SAUDE DE AMAMBAI",
+        "uf": "MS",
+        "municipio": "Amambai",
+        "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS ESPECIALIZADAS PARA A PRESTAÇÃO DE SERVIÇOS DE SAÚDE, VISANDO À CONFECÇÃO DE ARMAÇÃO METÁLICA DE PRÓTESE PARCIAL REMOVÍVEL INFERIOR E SUPERIOR, BEM COMO À CONFECÇÃO DE PRÓTESES DENTÁRIAS TOTAIS E PARCIAIS, INCLUINDO PRÓTESE TOTAL MANDIBULAR, PRÓTESE TOTAL MAXILAR, PRÓTESE PARCIAL MANDIBULAR REMOVÍVEL E PRÓTESE PARCIAL MAXILAR REMOVÍVEL, DESTINADAS AO ATENDIMENTO DOS PACIENTES USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE — SUS, ASSISTIDOS PELA REDE MUNICIPAL DE SAÚDE DE AMAMBAI/MS, PELO PERÍODO ESTIMADO DE 12 (DOZE) MESES”.",
+        "dataPublicacao": "2026-12-07T11:33:32",
+        "numeroControlePNCP": "13823697000142-1-000032/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SENADOR CANEDO",
+        "uf": "GO",
+        "municipio": "Senador Canedo",
+        "objeto": "Contratação de empresa especializada para elaboração, execução, acompanhamento e monitoramento do Projeto de Trabalho Técnico Social (PTTS), vinculado às obras de implantação do Sistema de Esgotamento Sanitário do Município de Senador Canedo/GO, em conformidade com as diretrizes da Caixa Econômica Federal, Portaria nº 464/2018 do Ministério das Cidades, Portaria MCID nº 75/2025 e Lei Federal nº 14.133/2021 e demais normativos aplicáveis. Ressalta-se que para abertura do credenciamento para execução do projeto indicado, no qual figurará como ÓRGÃO CONTRATANTE o Município de Senador Canedo, por meio da Secretaria Municipal de Infraestrutura Serviços e Mobilidade Urbana.",
+        "dataPublicacao": "2026-12-07T11:33:39",
+        "numeroControlePNCP": "25107525000151-1-000484/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE AMPARO",
+        "uf": "PB",
+        "municipio": "Amparo",
+        "objeto": "[Portal de Compras Públicas] - Aquisição parcelada de Kits Cestas Básicas, por período de 12 (doze) meses, visando atender a ao Município de Amparo/PB",
+        "dataPublicacao": "2026-12-07T12:03:29",
+        "numeroControlePNCP": "01612473000102-1-000046/2026",
+        "linkSistemaOrigem": "https://www.portaldecompraspublicas.com.br/processos/PB/Prefeitura-Municipal-de-Amparo-1590/CRED-012-2026-2026-530566"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SAO JOSE DA LAPA",
+        "uf": "MG",
+        "municipio": "São José da Lapa",
+        "objeto": "CREDENCIAMENTO DE ATLETAS PARA SELEÇÃO E CONCESSÃO DE BOLSA ATLETA, REALIZADO PELA SECRETARIA MUNICIPAL DE CULTURA, ESPORTE, TURISMO, JUVENTUDE E LAZER, PARA ATLETAS LAPENSES PRATICANTES DE ESPORTES RECONHECIDOS PELO COMITÊ OLÍMPICO BRASILEIRO – COB – OU O COMITÊ PARALÍMPICO BRASILEIRO ",
+        "dataPublicacao": "2026-12-07T12:24:13",
+        "numeroControlePNCP": "42774281000180-1-000098/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE TRES CORACOES",
+        "uf": "MG",
+        "municipio": "Três Corações",
+        "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS DE PLANTÃO DE 12H, NA UBS / ESF TRIÂNGULO, SITUADA NA RUA LUCIANO ANDRADE PEIXOTO, Nº 291, BAIRRO TRIÂNGULO, EM TRÊS CORAÇÕES - MG OU EM OUTRO(S) LOCAL(IS) DEFINIDO(S) PELA SECRETARIA MUNICIPAL DE SAÚDE, PARA ATENDIMENTO AOS PACIENTES CLASSIFICADOS COMO FICHA VERDE CONFORME O PROTOCOLO DE MANCHESTER.",
+        "dataPublicacao": "2026-12-07T13:24:58",
+        "numeroControlePNCP": "17955535000119-1-000347/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE COLORADO DO OESTE",
+        "uf": "RO",
+        "municipio": "Colorado do Oeste",
+        "objeto": "[LICITANET] - PRESTAÇÃO DE SERVIÇOS MÉDICOS MEDIANTE PESSOA JURÍDICA, COM EXECUÇÃO POR PROFISSIONAIS DEVIDAMENTE HABILITADOS E ESPECIALIZADOS, COM PRIORIDADE LOCAL E REGIONAL",
+        "dataPublicacao": "2026-12-07T13:39:51",
+        "numeroControlePNCP": "04391512000187-1-000120/2026",
+        "linkSistemaOrigem": "https://licitanet.com.br/sessao/210435"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE PARACATU",
+        "uf": "MG",
+        "municipio": "Paracatu",
+        "objeto": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DA AGRICULTURA FAMILIAR VIA CHAMADA PÚBLICA, EM ATENDIMENTO AO PROGRAMA NACIONAL DE ALIMENTAÇÃO ESCOLAR - PNAE, PARA ALIMENTAÇÃO DOS ALUNOS MATRICULADOS NAS ESCOLAS DA REDE MUNICIPAL E INSTITUIÇÕES DE ENSINO CONVENIADAS AO MUNICÍPIO DE PARACATU/MG.",
+        "dataPublicacao": "2026-12-07T13:48:11",
+        "numeroControlePNCP": "18278051000145-1-000326/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INT DE SAUDE DA COM DOS M DA REG DE C MOURAO",
+        "uf": "PR",
+        "municipio": "Campo Mourão",
+        "objeto": "Contratação de pessoas jurídicas atuantes na área de Palestras, Capacitação e Treinamento em habilidades socioemocionais e estratégias de enfrentamento dos serviços públicos municipais, na modalidade presencial, bem como, a elaboração de conteúdos técnicos relacionados às atividades dos serviços de saúde.",
+        "dataPublicacao": "2026-12-07T14:12:34",
+        "numeroControlePNCP": "95640322000101-1-000102/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNICIPAL DE SAUDE",
+        "uf": "GO",
+        "municipio": "Aragarças",
+        "objeto": "CONTRATAÇÃO DE PROFISSIONAIS DE SAÚDE PARA CREDENCIAMENTO VISA O CHAMAMENTO PÚBLICO PARA O CREDENCIAMENTO DE PESSOA JURÍDICA PARA PRESTAÇÃO DE SERVIÇOS DE  NUTRICIONISTA RT, FISIOTERAPEUTA RT E MEDICO PLANTONISTA PARA COMPOR A EQUIPE MULTIPROFISSIONAIS NO HOSPITAL MUNICIPAL GETULIO VARGAS DO MUNICÍPIO DE ARAGARÇAS/GO, ORGANIZADO E INTEGRADO AO SISTEMA ÚNICO DE SAÚDE – SUS / FMS.",
+        "dataPublicacao": "2026-12-07T14:12:48",
+        "numeroControlePNCP": "10465644000109-1-000192/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SALTO DO LONTRA",
+        "uf": "PR",
+        "municipio": "Salto do Lontra",
+        "objeto": "Credenciamento de profissionais odontologos  pessoas juridicas  para a prestacao de servicos aos usuarios do Sistema Unico de Saude   SUS  na rede publica municipal de saude  conforme as necessidades da Secretaria Municipal de Saude.",
+        "dataPublicacao": "2026-12-07T14:20:23",
+        "numeroControlePNCP": "76205707000104-1-000178/2026",
+        "linkSistemaOrigem": " "
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNICIPAL DE SAUDE",
+        "uf": "TO",
+        "municipio": "Dois Irmãos do Tocantins",
+        "objeto": "PROCESSO ADMINISTRATIVO EMITIDO PARA OCORRER DESPESA NA CONTRATAÇÃO DE PESSOAS JURÍDICAS ESPECIALIZADAS NA PRESTAÇÃO DE SERVIÇOS DE EXAMES LABORATORIAIS E ANÁLISES CLÍNICAS, COMPREENDENDO A REALIZAÇÃO DE PROCEDIMENTOS E EMISSÃO DE LAUDOS, EM ATENDIMENTO ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DE DOIS IRMÃOS DO TOCANTINS – TO.",
+        "dataPublicacao": "2026-12-07T14:22:54",
+        "numeroControlePNCP": "11390781000194-1-000003/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "DISTRITO FEDERAL SECRETARIA DE SAUDE",
+        "uf": "DF",
+        "municipio": "Brasília",
+        "objeto": "O objeto do presente Edital é o credenciamento de prestadores de serviços do Sistema Único de Saúde (SUS), visando à contratação de entidade especializada para PRESTAÇÃO DE SERVIÇO de EXAMES DE TOMOGRAFIA POR EMISSÃO DE PÓSITRONS (PET/CT), em atendimento às necessidades da Secretaria de Estado de Saúde do Distrito Federal – SES/DF",
+        "dataPublicacao": "2026-12-07T14:38:51",
+        "numeroControlePNCP": "00394700000108-1-000493/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SAO SEBASTIAO DO ANTA",
+        "uf": "MG",
+        "municipio": "São Sebastião do Anta",
+        "objeto": "Credenciamento de pessoas físicas e jurídicas para a prestação de serviços de médicos plantonistas, com a finalidade de garantir o atendimento médico contínuo, eficiente e humanizado aos usuários do Sistema Único de Saúde (SUS), no âmbito da Unidade Básica de Saúde (UBS) do Município de São Sebastião do Anta/MG, nos termos do art. 74, IV e art. 79 da Lei nº 14.133/2021,",
+        "dataPublicacao": "2026-12-07T14:46:33",
+        "numeroControlePNCP": "01613123000160-1-000140/2026",
+        "linkSistemaOrigem": "https://transparencia.saosebastiaodoanta.mg.gov.br/detalhe-da-licitacao/info/inex-4-2025/10651"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE PORTO ALEGRE",
+        "uf": "RS",
+        "municipio": "Porto Alegre",
+        "objeto": "1.1. O presente Edital tem por objeto o credenciamento de Organizacoes Fornecedoras (Cooperativas e Associacoes) de Agricultores Familiares, de Porto Alegre, para o fornecimento de generos alimenticios na modalidade Compra com Doacao Simultanea, conforme o Art. 14, II, do Decreto no 21.741/2022. 1.2. Os alimentos adquiridos serao destinados a Rede Socioassistencial e aos demais beneficiarios consumidores do PMAA, conforme as demandas estabelecidas pela SMIDH e listadas no Art. 13 do referido Decreto. 1.3. Este chamamento publico admite a participacao de Produtores Individuais (Agricultores Familiares) que sejam fornecedores de Porto Alegre, desde que atendam integralmente as exigencias deste Edital e legislacao aplicavel. ",
+        "dataPublicacao": "2026-12-07T14:49:59",
+        "numeroControlePNCP": "92963560000160-1-001614/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE MINAS NOVAS",
+        "uf": "MG",
+        "municipio": "Minas Novas",
+        "objeto": "CREDENCIAMENTO DE SERVIÇOS DE HOSPEDAGENS E FORNECIMENTO DE REFEIÇÕES E MARMITEX, COM OBJETIVO DE ATENDER AS DEMANDAS DE TODAS AS SECRETARIAS MUNICIPAIS.",
+        "dataPublicacao": "2026-12-07T15:02:01",
+        "numeroControlePNCP": "22516405000110-1-000159/2026",
+        "linkSistemaOrigem": "https://app2.ammlicita.org.br/pesquisa/121193"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE ESPIRITO SANTO DO DOURADO",
+        "uf": "MG",
+        "municipio": "Espírito Santo do Dourado",
+        "objeto": "Credenciamento de interessados para prestação de serviços de roçada e capina manual, leve e pesada, com roçadeira à combustão costal e locação de pulverizador agrícola com motorista, em atendimento às necessidades da Secretaria Municipal de Obras, Viação e Serviços Urbanos do Município de Espírito Santo do Dourado/MG. ***** VALOR TOTAL ESTIMADO DA COMPRA - 291.000,00 *****",
+        "dataPublicacao": "2026-12-07T15:03:26",
+        "numeroControlePNCP": "18675900000102-1-000199/2026",
+        "linkSistemaOrigem": "https://imaq.diretriz.net"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SANTA MARIA DO SUACUI",
+        "uf": "MG",
+        "municipio": "Santa Maria do Suaçuí",
+        "objeto": "Credenciamento de profissionais e/ou pessoas jurídicas para a prestação de serviços de Psicologia e Nutricionista, destinados ao atendimento das demandas da Secretaria Municipal de Educação de Santa Maria do Suaçuí/MG",
+        "dataPublicacao": "2026-12-07T15:09:09",
+        "numeroControlePNCP": "18409219000104-1-000062/2026",
+        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/120872"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE ALTO FELIZ",
+        "uf": "RS",
+        "municipio": "Alto Feliz",
+        "objeto": "Chamada Publica e a aquisicao de generos alimenticios da Agricultura Familiar e do Empreendedor Familiar Rural para atendimento ao Programa Nacional de Alimentacao Escolar   PNAE.",
+        "dataPublicacao": "2026-12-07T15:36:49",
+        "numeroControlePNCP": "92123926000192-1-000566/2026",
+        "linkSistemaOrigem": " "
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE E DE POLITICAS DE DESENVOLVIMENTO DA REGIAO DO CALCARIO - CISREC",
+        "uf": "MG",
+        "municipio": "Matozinhos",
+        "objeto": "CREDENCIAMENTO ELETRÔNICO PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESAS ESPECIALIZADAS NA PRESTAÇÃO DE SERVIÇOS DE FORNECIMENTO, TRANSPORTE E INSTALAÇÃO DE ELEMENTOS DE COMUNICAÇÃO VISUAL EM ÁREAS INTERNAS E EXTERNAS, INCLUINDO ADESIVOS, LONAS, PLACAS EM ACM (ALUMÍNIO COMPOSTO), ACRÍLICO, PVC, CHAPAS GALVANIZADAS E DEMAIS ITENS CORRELATOS, COM OU SEM ESTRUTURA METÁLICA, PARA ATENDIMENTO ÀS NECESSIDADES DOS MUNICÍPIOS CONSORCIADOS AO CISREC.",
+        "dataPublicacao": "2026-12-07T15:42:23",
+        "numeroControlePNCP": "01272081000141-1-000069/2026",
+        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/121486"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE MORRO REUTER",
+        "uf": "RS",
+        "municipio": "Morro Reuter",
+        "objeto": "A presente contratacao tem por objeto o credenciamento de pessoas juridicas especializadas na prestacao de servicos de borracharia  destinados a manutencao preventiva e corretiva dos pneus dos veiculos e maquinas pertencentes a frota municipal  abrangendo  micro onibus  onibus  caminhoes e maquinas pesadas  conforme demanda da Administracao Municipal e de acordo com as especificacoes  condicoes e valores.",
+        "dataPublicacao": "2026-12-07T15:51:23",
+        "numeroControlePNCP": "94707627000120-1-000612/2026",
+        "linkSistemaOrigem": " "
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SAO MIGUEL",
+        "uf": "RN",
+        "municipio": "São Miguel",
+        "objeto": "Credenciamento de pessoas jurídicas para a prestação, sob demanda, de serviços/fornecimento de manutenção preventiva e corretiva da frota de veículos e equipamentos do Município de São Miguel/RN, com fornecimento de peças, acessórios e componentes automotivos genuínos ou originais, admitidas peças paralelas de 1ª linha nos termos do Termo de Referência.",
+        "dataPublicacao": "2026-12-07T15:52:03",
+        "numeroControlePNCP": "08355463000188-1-000029/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SOBRALIA",
+        "uf": "MG",
+        "municipio": "Sobrália",
+        "objeto": "Chamamento público para credenciamento visando a Contratação de Leiloeiro Oficial para preparação, organização e condução de leilões públicos de bens móveis inservíveis da Prefeitura de Sobrália/MG.",
+        "dataPublicacao": "2026-12-07T15:57:35",
+        "numeroControlePNCP": "18083055000178-1-000021/2026",
+        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/121482"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE FLORAI",
+        "uf": "PR",
+        "municipio": "Floraí",
+        "objeto": "CREDENCIAMENTO VIA CHAMAMENTO PÚBLICO, PARA SELEÇÃO DE ENTIDADES DO TERCEIRO SETOR PARA QUE ATUEM JUNTO COM O MUNICÍPIO NA PROMOÇÃO E REALIZAÇÃO DO CAMPEONATO DE FUTEBOL SUÍÇO DO MUNICÍPIO DE FLORAÍ, ESTADO DO PARANÁ",
+        "dataPublicacao": "2026-12-07T16:02:22",
+        "numeroControlePNCP": "75731000000160-1-000149/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDACAO ESTATAL DE SAUDE DO PANTANAL",
+        "uf": "MS",
+        "municipio": "Coxim",
+        "objeto": "Credenciamento de empresas na Área da Saúde para a Prestação de Serviços médicos de Otorrinolaringologia, conforme suas necessidades e de acordo com os serviços e valores oriundos da Tabela anexo (I), constantes neste Edital.",
+        "dataPublicacao": "2026-12-07T16:05:44",
+        "numeroControlePNCP": "11285282000137-1-000112/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNICIPAL DE SAUDE",
+        "uf": "RJ",
+        "municipio": "Paraty",
+        "objeto": "Chamamento Público para seleção de entidade de direito privado sem fins lucrativos, qualificada como organização social na área de atuação de atenção em saúde, no âmbito do município de Paraty, para a gestão, operacionalização e execução dos serviços de saúde no Hospital Municipal Hugo Miranda, localizado no município de Paraty.",
+        "dataPublicacao": "2026-12-07T16:57:11",
+        "numeroControlePNCP": "12640342000155-1-000116/2025",
+        "linkSistemaOrigem": "https://www.paraty.rj.gov.br/publicacoes-oficiais/editais/edital-de-chamada-publica-no-0012026-fms"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNCIPAL DE EDUCACAO - FME",
+        "uf": "PE",
+        "municipio": "Tabira",
+        "objeto": "[Portal de Compras Públicas] - Contratação de Profissional e/ou Empresa Especializada para prestação de serviços de Implantação de Sistema de instalação e Monitoramento de Câmeras de Segurança, visando atender a Secretaria Municipal de Educação de Tabira/PE.",
+        "dataPublicacao": "2026-12-07T17:05:33",
+        "numeroControlePNCP": "48626721000138-1-000020/2026",
+        "linkSistemaOrigem": "https://www.portaldecompraspublicas.com.br/processos/PE/Fundo-Municipal-de-Educacao-de-Tabira-4977/CRED-002-2026-2026-530584"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE CAIRU",
+        "uf": "BA",
+        "municipio": "Cairu",
+        "objeto": "Credenciamento de profissionais médicos, pessoa jurídica, especializados em Neuropediatria (Neurologia Pediátrica), para a prestação de serviços médicos especializados, compreendendo a realização de consultas, avaliações clínicas e neurológicas, acompanhamento e orientações médicas aos alunos regularmente matriculados na Rede Municipal de Ensino de Cairu/BA que apresentem indicação ou necessidade de atendimento nessa especialidade",
+        "dataPublicacao": "2026-12-07T17:20:47",
+        "numeroControlePNCP": "14235907000144-1-000134/2026",
+        "linkSistemaOrigem": "sai.io.org.br/site/PublicadoPncp/175300?localConsulta=2&cod=1575"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNICIPAL DE SAUDE DE POMERODE",
+        "uf": "SC",
+        "municipio": "Pomerode",
+        "objeto": "CREDENCIAMENTO DE CLÍNICAS E PROFISSIONAIS ESPECIALIZADOS NA PRESTAÇÃO DE SERVIÇOS DE MÉDIA E ALTA COMPLEXIDADE PARA ATENDIMENTO AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE - SUS DO MUNICÍPIO DE POMERODE. PRESTADOR: AITAMED ATENDIMENTO MEDICO LTDA.",
+        "dataPublicacao": "2026-12-07T17:59:25",
+        "numeroControlePNCP": "11436910000138-1-000057/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNICIPAL DE SAUDE DE POMERODE",
+        "uf": "SC",
+        "municipio": "Pomerode",
+        "objeto": "CREDENCIAMENTO DE CLÍNICAS E PROFISSIONAIS ESPECIALIZADOS NA PRESTAÇÃO DE SERVIÇOS DE MÉDIA E ALTA COMPLEXIDADE PARA ATENDIMENTO AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE - SUS DO MUNICÍPIO DE POMERODE. PRESTADOR: HOSPITAL E MATERNIDADE RIO DO TESTO",
+        "dataPublicacao": "2026-12-07T18:14:38",
+        "numeroControlePNCP": "11436910000138-1-000058/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNICIPAL DE SAUDE DE POMERODE",
+        "uf": "SC",
+        "municipio": "Pomerode",
+        "objeto": "CREDENCIAMENTO DE ENTIDADES PRIVADAS, FILANTRÓPICAS E/OU SEM FINS LUCRATIVOS, CLÍNICAS E PROFISSIONAIS ESPECIALIZADOS, PRESTADORES DE SERVIÇOS DE ASSISTÊNCIA À SAÚDE PARA CONSULTAS DE NÍVEL SUPERIOR, PROCEDIMENTOS AMBULATORIAIS, PROCEDIMENTOS GINECOLÓGICOS, PROCEDIMENTOS ODONTOLÓGICOS E EXAMES COMPLEMENTARES DE MÉDIA E ALTA COMPLEXIDADE PARA ATENDIMENTO AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE - SUS DO MUNICÍPIO DE POMERODE.  PRESTADOR: GPC SERVIÇOS MEDICOS LTDA.",
+        "dataPublicacao": "2026-12-07T18:42:42",
+        "numeroControlePNCP": "11436910000138-1-000059/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL MULTIFINALITARIO DE MINAS GERAIS - CIM/MG",
+        "uf": "MG",
+        "municipio": "Mateus Leme",
+        "objeto": "Gerenciamento, operacionalização, coordenação, supervisão, auditoria, faturamento e execução integrada das ações e serviços de saúde de atenção especializada ambulatorial (SUS) ofertados pelo Centro de Especialidades Médicas – PROVIDA, no Município de Mateus Leme/MG, pelo prazo de 36 (trinta e seis) meses, contemplando 170 (cento e setenta) linhas de serviços e procedimentos.",
+        "dataPublicacao": "2026-12-07T22:37:16",
+        "numeroControlePNCP": "60975983000103-1-000010/2026",
+        "linkSistemaOrigem": "https://app2.ammlicita.org.br/pesquisa/121501"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE JOAQUIM PIRES",
+        "uf": "PI",
+        "municipio": "Joaquim Pires",
+        "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS ESPECIALIZADAS NA PRESTAÇÃO DE SERVIÇOS MÉDICOS, VISANDO ATENDER ÀS DEMANDAS DA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE JOAQUIM PIRES-PI",
+        "dataPublicacao": "2026-12-07T22:51:59",
+        "numeroControlePNCP": "06554208000139-1-000058/2026",
+        "linkSistemaOrigem": "http://www.joaquimpirescontrata.com.br"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNICIPAL DE SAUDE DE POMERODE",
+        "uf": "SC",
+        "municipio": "Pomerode",
+        "objeto": "CONTRATAÇÃO VIA SISTEMA CONTRATA MAIS BRASIL PARA CONTRATAÇÃO DE SERVIÇOS DE ELETRICISTA PARA INSTALAÇÃO E POSTERIOR RETIRADA DA ILUMINAÇÃO NATALINA (PISCA-PISCAS) NAS UNIDADES DE SAÚDE DO MUNICÍPIO DE POMERODE/SC RELACIONADAS NO ANEXO. O SERVIÇO INCLUI TAMBÉM O FORNECIMENTO E A INSTALAÇÃO DE 12 (DOZE) TOMADAS ELÉTRICAS NO TOTAL. - EDITAL DE CREDENCIAMENTO 003/2025 DO MINISTÉRIO DA GESTÃO E DA INOVAÇÃO EM SERVIÇOS PÚBLICOS",
+        "dataPublicacao": "2026-12-08T07:51:25",
+        "numeroControlePNCP": "11436910000138-1-000060/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "CONSORCIO INTERMUNICIPAL MULTIFINALITARIO CIS-VERDE",
+        "uf": "MG",
+        "municipio": "Carangola",
+        "objeto": "Registro de preços para futura e eventual contratação de empresa especializada no fornecimento de óculos de grau completos, compreendendo lentes oftálmicas, armações, montagem e acessórios, incluindo os serviços de medição e ajustes necessários, destinados ao atendimento das demandas dos municípios consorciados, conforme especificações técnicas, quantitativos e condições estabelecidas neste Edital e seus anexos.",
+        "dataPublicacao": "2026-12-08T08:35:51",
+        "numeroControlePNCP": "02034350000102-1-000072/2026",
+        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/121531"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE WENCESLAU BRAZ",
+        "uf": "MG",
+        "municipio": "Wenceslau Braz",
+        "objeto": "CONTRATACAO DE LEILOEIRO OFICIAL PARA PRESTACAO DE SERVICOS PARA ALIENACAO DE BENS MOVEIS INSERVIVEIS",
+        "dataPublicacao": "2026-12-08T08:37:01",
+        "numeroControlePNCP": "18026013000103-1-000104/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE JABOTI",
+        "uf": "PR",
+        "municipio": "Jaboti",
+        "objeto": "Serviços de casa de apoio a pacientes em tratamento de saúde nas cidades de Londrina. objetivando atender as necessidades da Secretaria Municipal de Saúde de Jaboti/PR",
+        "dataPublicacao": "2026-12-08T08:38:00",
+        "numeroControlePNCP": "75969667000104-1-000146/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE JABOTI",
+        "uf": "PR",
+        "municipio": "Jaboti",
+        "objeto": "Credenciamento para contratação de pessoa jurídica especializada para a prestação de serviços médicos de assistência pré-natal, atendimento obstétrico e realização de partos cesáreos no Município de Jaboti/PR",
+        "dataPublicacao": "2026-12-08T08:42:45",
+        "numeroControlePNCP": "75969667000104-1-000147/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE GRAVATAL",
+        "uf": "SC",
+        "municipio": "Gravatal",
+        "objeto": "A contratação, por meio do credenciamento junto ao Programa Contrata+Brasil A contratação, por meio do credenciamento junto ao Programa Contrata+Brasil, de empresa especializada para a execução de serviços de manutenção e reparo de 25 (vinte e cinco) bueiros, incluindo a recomposição de blocos sextavados, conforme as condições identificadas nas fotografias.",
+        "dataPublicacao": "2026-12-08T09:05:47",
+        "numeroControlePNCP": "82926569000147-1-000211/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE GRAVATAL",
+        "uf": "SC",
+        "municipio": "Gravatal",
+        "objeto": "A contratação, por meio do credenciamento junto ao Programa Contrata+Brasil, de empresa especializada para a execução de serviços de manutenção e reparos no cemitério municipal, contemplando a correção de rachaduras, vedação e deslocamento de túbulos, bem como a impermeabilização de aproximadamente 50 túmulos antigos, com disponibilização de 5 (cinco) dias de mão de obra",
+        "dataPublicacao": "2026-12-08T09:06:34",
+        "numeroControlePNCP": "82926569000147-1-000212/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE CANDEIAS",
+        "uf": "BA",
+        "municipio": "Candeias",
+        "objeto": "Credenciamento de Leiloeiros Oficiais, regularmente matriculados na Junta Comercial competente, para prestação de serviços especializados de preparação, organização, divulgação, realização, formalização e encerramento de leilões públicos destinados à alienação de bens móveis considerados inservíveis, antieconômicos, ociosos ou sem utilidade para o Município de Candeias/BA, observadas a Lei Federal nº 14.133/2021, o Decreto-Lei Federal nº 21.981/1932 e demais normas aplicáveis.",
+        "dataPublicacao": "2026-12-08T09:07:59",
+        "numeroControlePNCP": "13830336000123-1-000242/2026",
+        "linkSistemaOrigem": "sai.io.org.br/site/PublicadoPncp/175305?localConsulta=2&cod=2199"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE BAYEUX",
+        "uf": "PB",
+        "municipio": "Bayeux",
+        "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS DE DIREITO PRIVADO PARA PRESTAÇÃO DE SERVIÇOS OFTALMOLÓGICOS (CONSULTAS, EXAMES DIAGNÓSTICOS, CIRURGIAS E OFERTAS DE CUIDADOS INTEGRADOS – OCI), DE FORMA COMPLEMENTAR, AOS USUÁRIOS DO SUS DO MUNICÍPIO DE BAYEUX/PB.",
+        "dataPublicacao": "2026-12-08T09:16:45",
+        "numeroControlePNCP": "08924581000160-1-000115/2026",
+        "linkSistemaOrigem": "http://www.portaldecomprasbayeux.com.br"
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SAO JOAO DO POLESINE",
+        "uf": "RS",
+        "municipio": "São João do Polêsine",
+        "objeto": "CREDENCIAMENTO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE HIGIENIZAÇÃO DOS RESERVATÓRIOS DE ÁGUA MUNICIPAIS E DEDETIZAÇÃO DO CENTRO DE EVENTOS MUNICIPAL ALFREDO ROBERTO BORTOLOTTO",
+        "dataPublicacao": "2026-12-08T09:43:10",
+        "numeroControlePNCP": "94444247000140-1-000376/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNICIPAL DE SAUDE",
+        "uf": "SC",
+        "municipio": "Mafra",
+        "objeto": "Credenciamento de pessoas jurídicas prestadoras de serviços de saúde para realização de procedimentos clínicos eletivos de atendimento ambulatorial e multiprofissional destinados a pacientes com deficiência intelectual moderada e severa, Transtorno do Espectro Autista (TEA) nível 3 de suporte e crianças de até 06 (seis) anos com atraso global do desenvolvimento, com sede no Município de Mafra/SC e/ou região, para atendimento aos usuários encaminhados pelas Unidades de Saúde do Município, por meio da Secretaria Municipal de Saúde, com remuneração conforme os valores estabelecidos na Tabela de Procedimentos do Sistema Único de Saúde (SIGTAP/SUS), de acordo com os procedimentos efetivamente realizados",
+        "dataPublicacao": "2026-12-08T09:43:31",
+        "numeroControlePNCP": "10491693000116-1-000030/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "FUNDO MUNICIPAL DE SAUDE DE PROFESSOR JAMIL",
+        "uf": "GO",
+        "municipio": "Professor Jamil",
+        "objeto": "CREDENCIAMENTO PARA A CONTRATAÇÃO DE PROFISSIONAIS LIBERAIS E CONDUTORES DE AMBULÂNCIA, PARA ATENDER AS DEMANDAS DA SECRETARIA MUNICIPAL DE SAÚDE.",
+        "dataPublicacao": "2026-12-08T09:51:03",
+        "numeroControlePNCP": "11275251000103-1-000101/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CENTRO VASCULAR DE SANTA CATARINA LTDA SS (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:23",
+        "numeroControlePNCP": "01336261000140-1-000131/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "OLYMPUS EXCENCIA EM ATIVIDADE FISICA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:26",
+        "numeroControlePNCP": "01336261000140-1-000132/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "LUMINÁ FISIOTERAPIA E PILATES (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:27",
+        "numeroControlePNCP": "01336261000140-1-000133/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "INSTITUTO OLHAR PREMIUM LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:29",
+        "numeroControlePNCP": "01336261000140-1-000134/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "VIDA NEUROFUNCIONAL LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:30",
+        "numeroControlePNCP": "01336261000140-1-000135/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "LABORATÓRIO POLICENTER LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:31",
+        "numeroControlePNCP": "01336261000140-1-000136/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "IMEDIC DIAGNOSTICO POR IMAGEM LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:32",
+        "numeroControlePNCP": "01336261000140-1-000137/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "FUNDAÇÃO MEDICO ASSIT DO TRAB RURAL DE NOVA ERECHIM (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:34",
+        "numeroControlePNCP": "01336261000140-1-000138/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "MARCELO ZENI UROLOGIA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:37",
+        "numeroControlePNCP": "01336261000140-1-000139/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "SOMA MÉDICOS ASSOCIADOS (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:40",
+        "numeroControlePNCP": "01336261000140-1-000140/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "FISIOTERAPIA DRA NADIA MARIA DE MARCO SANDRIN SS (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:43",
+        "numeroControlePNCP": "01336261000140-1-000141/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA DE FISIOTERAPIA VMP LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:44",
+        "numeroControlePNCP": "01336261000140-1-000142/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "AIMA CLINICA INTEGRADA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:45",
+        "numeroControlePNCP": "01336261000140-1-000143/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "ANALISA LABORATÓRIO DE ANALISES CLINICAS LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:46",
+        "numeroControlePNCP": "01336261000140-1-000144/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "ANALISA LABORATÓRIO DE ANALISES CLINICAS LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:49",
+        "numeroControlePNCP": "01336261000140-1-000145/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "OTOLARI CLINICA DE OTORRINOLARINGOLOGIA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:51",
+        "numeroControlePNCP": "01336261000140-1-000146/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "HM SAUDE S/S (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:52",
+        "numeroControlePNCP": "01336261000140-1-000147/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA MEDICA RADIMAGEM LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:53",
+        "numeroControlePNCP": "01336261000140-1-000148/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA MEDICA RADIMAGEM LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:55",
+        "numeroControlePNCP": "01336261000140-1-000149/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "ASSOCIAÇÃO DE ASSISTENCIA HOSPITALAR SANTO EXPEDITO (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:56",
+        "numeroControlePNCP": "01336261000140-1-000150/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA MEDICA DAIANA DAMBROSO LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:57",
+        "numeroControlePNCP": "01336261000140-1-000151/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA MEDICA DR. JOAO RAFAEL DE OLIVEIRA  DIAS LTDA(Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:57",
+        "numeroControlePNCP": "01336261000140-1-000152/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CIES - CENTRO INTEGRADO DE ESPECIALIDADES EM SAÚDE LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:21:58",
+        "numeroControlePNCP": "01336261000140-1-000153/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA INTEGRADA XANXERENSE LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:00",
+        "numeroControlePNCP": "01336261000140-1-000154/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "ASSOCIAÇÃO HOSPITALAR LENOIR VARGAS FERREIRA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:02",
+        "numeroControlePNCP": "01336261000140-1-000155/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "SAUDE CLINICA INTEGRADA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:05",
+        "numeroControlePNCP": "01336261000140-1-000156/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA DE FONOAUDIOLOGIA RAQUEL NERES DALL AGNOL LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:08",
+        "numeroControlePNCP": "01336261000140-1-000157/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CM OPTICA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:09",
+        "numeroControlePNCP": "01336261000140-1-000158/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "ALBUQUERQUE SERVIÇOS MEDICOS LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:09",
+        "numeroControlePNCP": "01336261000140-1-000159/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "OFIZZI DIAGNOSTICOS LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:13",
+        "numeroControlePNCP": "01336261000140-1-000160/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "TECNOLAB LABORATORIO DE ANALISES CLINICAS LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:15",
+        "numeroControlePNCP": "01336261000140-1-000161/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "FUNDAÇÃO HOSPITALAR SÃO LOURENÇO (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:18",
+        "numeroControlePNCP": "01336261000140-1-000162/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA ANDREATTA SOCIEDADE SIMPLES LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:20",
+        "numeroControlePNCP": "01336261000140-1-000163/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA MEDICA TISSIANI LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:22",
+        "numeroControlePNCP": "01336261000140-1-000164/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "ASSOCIAÇÃO HOSPITALAR BENEFICENTE DE MODELO (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:24",
+        "numeroControlePNCP": "01336261000140-1-000165/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "FELTRIN E MOTERLE MEDICINA E SEGURANÇA NO TRABALHO LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:27",
+        "numeroControlePNCP": "01336261000140-1-000166/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "KURESKI E MARTINS CLINICA MÉDICA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:30",
+        "numeroControlePNCP": "01336261000140-1-000167/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "LBS OFTALMOLOGIA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:32",
+        "numeroControlePNCP": "01336261000140-1-000168/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "PB SERVIÇOS DERMATOLOGICOS LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:35",
+        "numeroControlePNCP": "01336261000140-1-000169/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "VICLY SERVIÇOS MEDICOS LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:37",
+        "numeroControlePNCP": "01336261000140-1-000170/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "VITASOM CLINICA ESPECIALIZADA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:38",
+        "numeroControlePNCP": "01336261000140-1-000171/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "ACHYLLES TOMAZELLI NETO LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:39",
+        "numeroControlePNCP": "01336261000140-1-000172/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "MEDICAL PRIME DO BRASIL LTDA (Processo 271/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:41",
+        "numeroControlePNCP": "01336261000140-1-000173/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "ALFAMED ESPECIALIDADES MEDICAS LTDA - FILIAL (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:43",
+        "numeroControlePNCP": "01336261000140-1-000174/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA ESPINOSA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:45",
+        "numeroControlePNCP": "01336261000140-1-000175/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLIMED S/S LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:48",
+        "numeroControlePNCP": "01336261000140-1-000176/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "JESSICA AGNES BUENOS (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:51",
+        "numeroControlePNCP": "01336261000140-1-000177/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "OTICA CHAPECO LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:53",
+        "numeroControlePNCP": "01336261000140-1-000178/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "EXAMINE LAB LABORATORIO DE ANALISES CLINICAS LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:22:56",
+        "numeroControlePNCP": "01336261000140-1-000179/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "HOSPITAL REGIONAL DE PALMITOS(Processo n° 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS.",
+        "dataPublicacao": "2026-12-08T10:22:57",
+        "numeroControlePNCP": "01336261000140-1-000180/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE SENADOR LA ROCQUE",
+        "uf": "MA",
+        "municipio": "Senador La Rocque",
+        "objeto": "CREDENCIAMENTO DE LABORATÓRIOS PARA CONFECÇÃO DE PRÓTESE TOTAL E PRÓTESE PARCIAL REMOVÍVEL, INCLUINDO MÃO DE OBRA E MATERIAL, PARA ATENDIMENTO AOS PACIENTES DA REDE BÁSICA DE SAÚDE DO MUNICÍPIO DE SENADOR LA ROCQUE/MA.",
+        "dataPublicacao": "2026-12-08T10:24:56",
+        "numeroControlePNCP": "01598970000101-1-000038/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "OTICA OLIVEIRA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:37:14",
+        "numeroControlePNCP": "01336261000140-1-000181/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "SANTÉ CONDICIONAMENTO FISICO E SAUDE LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:37:17",
+        "numeroControlePNCP": "01336261000140-1-000182/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CENTRO AVANÇADO DE CARDIOLOGIA E VASCULAR DO PARANA SOCIEDADE SIMPLES LIMITADA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:37:20",
+        "numeroControlePNCP": "01336261000140-1-000183/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "OTOCLIN-CLINICA AUDIOLOGICA DO OESTE S/S LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:37:22",
+        "numeroControlePNCP": "01336261000140-1-000184/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "LABORATORIO DE ANALISES CLINICAS FAXINAL LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:37:25",
+        "numeroControlePNCP": "01336261000140-1-000185/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "RTD DIAGNOSTICOS POR IMAGEM LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:37:29",
+        "numeroControlePNCP": "01336261000140-1-000186/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA DE OLHOS KUCZMAINSKI (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:37:32",
+        "numeroControlePNCP": "01336261000140-1-000187/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA PSICOLOGICA AVALIAR P.S LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:37:33",
+        "numeroControlePNCP": "01336261000140-1-000188/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "MEDENF SC SERVIÇOS MEDICO LTDA (Processo 189/2025) - CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS PARA A DISPONIBILIZAÇÃO DE MÉDICOS CLÍNICOS GERAIS QUE ATUARÃO NAS UNIDADES BÁSICAS DE SAÚDE (UBS) DOS MUNICÍPIOS CONSORCIADOS, QUANDO HOUVER CARÊNCIA DE PROFISSIONAIS EM SEUS QUADROS DE EMPREGADOS",
+        "dataPublicacao": "2026-12-08T10:37:34",
+        "numeroControlePNCP": "01336261000140-1-000189/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "VALENTINI SAUDE LTDA (Processo 189/2025) - CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS PARA A DISPONIBILIZAÇÃO DE MÉDICOS CLÍNICOS GERAIS QUE ATUARÃO NAS UNIDADES BÁSICAS DE SAÚDE (UBS) DOS MUNICÍPIOS CONSORCIADOS, QUANDO HOUVER CARÊNCIA DE PROFISSIONAIS EM SEUS QUADROS DE EMPREGADOS",
+        "dataPublicacao": "2026-12-08T10:37:37",
+        "numeroControlePNCP": "01336261000140-1-000190/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "MUNICIPIO DE RIACHAO DO JACUIPE",
+        "uf": "BA",
+        "municipio": "Riachão do Jacuípe",
+        "objeto": "O presente Edital tem por objeto o credenciamento permanente de pessoas jurídicas interessadas em integrar o Sistema de Compras Expressas – SICX para fornecimento, sob demanda, de bens, equipamentos, materiais, peças, acessórios, componentes, periféricos e suprimentos de informática e de tecnologia da informação e comunicação – TIC, abrangendo computadores, estações de trabalho, notebooks, servidores, monitores, impressoras, scanners, equipamentos de armazenamento de dados, equipamentos de rede e conectividade, telefonia e comunicação, câmeras e equipamentos de videomonitoramento, nobreaks, componentes eletrônicos vinculados à infraestrutura tecnológica e demais itens correlatos, por meio da plataforma eletrônica SICX, mediante participação em futuras oportunidades de compra destinadas ao atendimento das necessidades da Administração Pública Municipal",
+        "dataPublicacao": "2026-12-08T10:39:21",
+        "numeroControlePNCP": "14043269000160-1-000078/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "FUNDACAO UNIVERSITARIA DO DESENVOLVIMENTO DO OESTE - FUNDESTE (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:39:55",
+        "numeroControlePNCP": "01336261000140-1-000191/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "GHENO & BRAUN SERVIÇOS MÉDICOS LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:39:58",
+        "numeroControlePNCP": "01336261000140-1-000192/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLÍNICA DE ORTOPEDIA E TRAUMATOLOGIA CHAPECÓ S/S LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:01",
+        "numeroControlePNCP": "01336261000140-1-000193/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA MEDICA DRA. PATRICIA RAUBER LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:03",
+        "numeroControlePNCP": "01336261000140-1-000194/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "VOLTZ CENTRO DE TREINAMENTO E RECOVERY LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:05",
+        "numeroControlePNCP": "01336261000140-1-000195/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "BATTISTEL SERVICOS MEDICOS LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:08",
+        "numeroControlePNCP": "01336261000140-1-000196/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "LÂMINA LABORATÓRIO DE ANALISES CLINICAS LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:11",
+        "numeroControlePNCP": "01336261000140-1-000197/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "ENDOGASTROPB CLINICA DE EXAMES LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:16",
+        "numeroControlePNCP": "01336261000140-1-000198/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CENTRO FITNESS TREINAMENTO E REABILITAÇÃO LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:18",
+        "numeroControlePNCP": "01336261000140-1-000199/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "ASSOCIAÇÃO HOSPITALAR BENEFICENTE DE SAUDADES (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:21",
+        "numeroControlePNCP": "01336261000140-1-000200/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CONFIANÇA DIAGNOSTICA LABORATORIO DE ANALISES CLINICAS LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:25",
+        "numeroControlePNCP": "01336261000140-1-000201/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "TUNI SERVICOS MEDICOS LTDA (Processo 189/2025) - CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS PARA A DISPONIBILIZAÇÃO DE MÉDICOS CLÍNICOS GERAIS QUE ATUARÃO NAS UNIDADES BÁSICAS DE SAÚDE (UBS) DOS MUNICÍPIOS CONSORCIADOS, QUANDO HOUVER CARÊNCIA DE PROFISSIONAIS EM SEUS QUADROS DE EMPREGADOS",
+        "dataPublicacao": "2026-12-08T10:40:27",
+        "numeroControlePNCP": "01336261000140-1-000202/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "REBELATTO DERMATOLOGIA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:31",
+        "numeroControlePNCP": "01336261000140-1-000203/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "INSTITUTO OLHAR PREMIUM CHAPECO LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:34",
+        "numeroControlePNCP": "01336261000140-1-000204/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CORDEIRO E VALENTINI ODONTOLOGIA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:37",
+        "numeroControlePNCP": "01336261000140-1-000205/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLÍNICA CUIDAR E SER LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:40",
+        "numeroControlePNCP": "01336261000140-1-000206/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "PGO GINECOLOGIA E OBSTETRICIA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:42",
+        "numeroControlePNCP": "01336261000140-1-000207/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "OTOLARI CLÍNICA DE OTORRINOLARINGOLOGIA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:45",
+        "numeroControlePNCP": "01336261000140-1-000208/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "MONTAGNER & LIN FONOAUDIOLOGIA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:49",
+        "numeroControlePNCP": "01336261000140-1-000210/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "ABATTI & BOUFLEUR SERVICOS MEDICOS LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:53",
+        "numeroControlePNCP": "01336261000140-1-000212/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "SAUDE CLINICA INTEGRADA LTDA  (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:40:56",
+        "numeroControlePNCP": "01336261000140-1-000213/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "ATUATTI SERVICOS MEDICOS LTDA (Processo 188/2025) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS ESPECIALIZADOS DE SAÚDE (MÉDICO REGULADOR E MEDICO AUDITOR), PARA ATENDIMENTO DAS NECESSIDADES DO CONSÓRCIO PÚBLICO INTERFEDERATIVO DE SAÚDE DO OESTE DE SANTA CATARINA, BEM COMO DOS MUNICÍPIOS CONSORCIADOS.",
+        "dataPublicacao": "2026-12-08T10:40:59",
+        "numeroControlePNCP": "01336261000140-1-000214/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "ATUATTI SERVICOS MEDICOS LTDA (Processo 189/2025) - CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS PARA A DISPONIBILIZAÇÃO DE MÉDICOS CLÍNICOS GERAIS QUE ATUARÃO NAS UNIDADES BÁSICAS DE SAÚDE (UBS) DOS MUNICÍPIOS CONSORCIADOS, QUANDO HOUVER CARÊNCIA DE PROFISSIONAIS EM SEUS QUADROS DE EMPREGADOS",
+        "dataPublicacao": "2026-12-08T10:41:03",
+        "numeroControlePNCP": "01336261000140-1-000215/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA MEDICA TOMASI BERTOTTO LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:41:06",
+        "numeroControlePNCP": "01336261000140-1-000216/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA MEDICA TOMASI BERTOTTO LTDA (Processo 189/2025) - CREDENCIAMENTO DE EMPRESAS ESPECIALIZADAS PARA A DISPONIBILIZAÇÃO DE MÉDICOS CLÍNICOS GERAIS QUE ATUARÃO NAS UNIDADES BÁSICAS DE SAÚDE (UBS) DOS MUNICÍPIOS CONSORCIADOS, QUANDO HOUVER CARÊNCIA DE PROFISSIONAIS EM SEUS QUADROS DE EMPREGADOS",
+        "dataPublicacao": "2026-12-08T10:41:09",
+        "numeroControlePNCP": "01336261000140-1-000217/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "CLINICA RIVIERA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:41:14",
+        "numeroControlePNCP": "01336261000140-1-000220/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Credenciamento",
+        "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC",
+        "uf": "SC",
+        "municipio": "Chapecó",
+        "objeto": "FLUIR ESPACO DE PATINACAO ARTISTICA, TERAPIA E ESTETICA INTEGRATIVA LTDA (Processo 332/2024) - CREDENCIAMENTO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS DE SAÚDE NAS ÁREAS DE ASSISTÊNCIA E ATENDIMENTO MÉDICO EM REGIME AMBULATORIAL OU HOSPITALAR, DE SERVIÇOS AUXILIARES DE DIAGNÓSTICO E TERAPIA, SERVIÇOS ODONTOLÓGICOS, EXCLUÍDOS OS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA, E FORNECIMENTO DE ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS (OPM’S), COMPLEMENTANDO SERVIÇOS DE SAÚDE OFERTADOS PELA REDE DE SAÚDE PÚBLICA AOS USUÁRIOS DO SISTEMA ÚNICO DE SAÚDE – SUS",
+        "dataPublicacao": "2026-12-08T10:41:16",
+        "numeroControlePNCP": "01336261000140-1-000221/2026",
+        "linkSistemaOrigem": ""
       }
     ],
     "erros": []
