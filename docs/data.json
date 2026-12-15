@@ -1,6 +1,6 @@
 {
   "transferegov": {
-    "geradoEm": "2026-12-14",
+    "geradoEm": "2026-12-15",
     "municipio": "Junqueirópolis",
     "ibge": 3526001,
     "totalProgramasAbertos": 0,
@@ -82,17 +82,287 @@
     ]
   },
   "pncp": {
-    "geradoEm": "2026-12-14",
+    "geradoEm": "2026-12-15",
     "janelaDias": 30,
     "modalidadesConsultadas": [
       "Manifestação de Interesse",
       "Credenciamento"
     ],
-    "totalAvisos": 0,
-    "avisos": [],
+    "totalAvisos": 27,
+    "avisos": [
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "CONSORCIO INTERMUNICIPAL DA REGIAO SUDOESTE DA GRANDE SAO PAULO",
+        "uf": "SP",
+        "municipio": "Itapecerica da Serra",
+        "objeto": "EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE SOLUÇÕES EDUCACIONAIS E SOCIOEDUCATIVAS INTEGRADAS, COMPREENDENDO COLEÇÕES DE MATERIAIS PARADIDÁTICOS DESTINADOS AOS ESTUDANTES E PROFESSORES DO 1º AO 9º ANO DO ENSINO FUNDAMENTAL DAS REDES PÚBLICAS MUNICIPAIS DE ENSINO, CONTEMPLANDO EDUCAÇÃO CLIMÁTICA E AMBIENTAL, EDUCAÇÃO PARA AS RELAÇÕES ÉTNICO-RACIAIS E HISTÓRIA E CULTURA AFRO-BRASILEIRA E INDÍGENA, PRÁTICAS CORPORAIS E INCENTIVO ÀS ATIVIDADES ESPORTIVAS, BEM COMO COLEÇÕES DE APOIO E CAPACITAÇÃO PARA ORIENTAÇÃO E INTERVENÇÃO NA ÁREA DE ASSISTÊNCIA SOCIAL, DESTINADAS ÀS SECRETARIAS MUNICIPAIS DE ASSISTÊNCIA OU DE SERVIÇOS SOCIAIS, AOS PROFISSIONAIS DA REDE SOCIOASSISTENCIAL E AOS PÚBLICOS POR ELAS ATENDIDOS.",
+        "dataPublicacao": "2026-11-25T15:16:21",
+        "numeroControlePNCP": "05031043000158-1-000024/2026",
+        "linkSistemaOrigem": "http://www.licitaconisud.com.br"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE SOROCABA",
+        "uf": "SP",
+        "municipio": "Sorocaba",
+        "objeto": "RP DE BROCAS ODONTOLOGICAS P/ATENDER A R EDE MUNCIPAL DE SAUDE BUCAL DE SOROCABA",
+        "dataPublicacao": "2026-11-26T09:01:16",
+        "numeroControlePNCP": "46634044000174-1-000350/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE SOROCABA",
+        "uf": "SP",
+        "municipio": "Sorocaba",
+        "objeto": "RP MEDICAMENTOS FB/DC (CONSTANTES DA REL ACAO MUNIC DE MEDICAMENTOS - REMUME)",
+        "dataPublicacao": "2026-12-03T15:49:10",
+        "numeroControlePNCP": "46634044000174-1-000363/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE SOROCABA",
+        "uf": "SP",
+        "municipio": "Sorocaba",
+        "objeto": "RP DE COLETOR DE ARTIGOS PERFUROCORTANTE S DESCARTAVEIS OBJ NATUREZA COMUM",
+        "dataPublicacao": "2026-12-03T15:51:30",
+        "numeroControlePNCP": "46634044000174-1-000364/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE SOROCABA",
+        "uf": "SP",
+        "municipio": "Sorocaba",
+        "objeto": "REGISTRO DE PRECOS DE SONDA DE GASTRONOM IA TIPO BOTAO PARA ATENDER A R.M.S.",
+        "dataPublicacao": "2026-12-03T16:14:34",
+        "numeroControlePNCP": "46634044000174-1-000366/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE SOROCABA",
+        "uf": "SP",
+        "municipio": "Sorocaba",
+        "objeto": "REGISTRO DE PRECOS DE SERINGAS DESCARTAV EIS PARA APLICACAO DE INSULINA",
+        "dataPublicacao": "2026-12-03T19:09:41",
+        "numeroControlePNCP": "46634044000174-1-000369/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE DRACENA",
+        "uf": "SP",
+        "municipio": "Dracena",
+        "objeto": "SELEÇÃO DE EMPRESA DE SERVIÇOS DE CONSERVAÇÃO DE ENERGIA - ESCO (ENERGY SERVICES COMPANY), OU EMPRESA DE ENGENHARIA PARA ELABORAÇÃO DE DIAGNÓSTICO ENERGÉTICO, DE MEDIÇÃO E VERIFICAÇÃO, REALIZAÇÃO DE PROJETO BÁSICO E EXECUTIVO E DEMAIS DOCUMENTOS NECESSÁRIOS A VIABILIZAR A PARTICIPAÇÃO DA PREFEITURA MUNICIPAL DE DRACENA/SP COMO BENEFICIÁRIA NO PROGRAMA DE EFICIÊNCIA ENERGÉTICA DA ELEKTRO REDES S.A , NO ÂMBITO DA CHAMADA PÚBLICA 01/2026",
+        "dataPublicacao": "2026-12-04T09:49:45",
+        "numeroControlePNCP": "44880060000111-1-000275/2026",
+        "linkSistemaOrigem": " https://portal.dracena.sp.gov.br:8079/comprasedital/"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE SOROCABA",
+        "uf": "SP",
+        "municipio": "Sorocaba",
+        "objeto": "REGISTRO DE PRECOS DE MEDICAMENTOS FB/ND C",
+        "dataPublicacao": "2026-12-08T15:32:54",
+        "numeroControlePNCP": "46634044000174-1-000382/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE SOROCABA",
+        "uf": "SP",
+        "municipio": "Sorocaba",
+        "objeto": "REGISTRO DE PRECOS DE FRALDAS E INSUMOS PARA ATENDER MANDADO JUDICIAL",
+        "dataPublicacao": "2026-12-11T15:10:06",
+        "numeroControlePNCP": "46634044000174-1-000386/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "GUARUJA PREVIDENCIA",
+        "uf": "SP",
+        "municipio": "Guarujá",
+        "objeto": "ACORDO DE COOPERACAO TECNICA - ACT ",
+        "dataPublicacao": "2026-12-14T15:48:37",
+        "numeroControlePNCP": "17391027000155-1-000080/2026",
+        "linkSistemaOrigem": ""
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE CARIRIACU",
+        "uf": "CE",
+        "municipio": "Caririaçu",
+        "objeto": "AQUISIÇÃO DE 01 (UM) MICRO-ÔNIBUS 29 LUGARES E 01 (UM) MICRO-ÔNIBUS ESCOLAR PARA 51 LUGARES, DESTINADOS À SECRETARIA MUNICIPAL DE EDUCAÇÃO DO MUNICÍPIO DE CARIRIAÇU/CE, MEDIANTE ADESÃO À ATA DE REGISTRO DE PREÇOS Nº 202602030001, ORIUNDA DO PREGÃO ELETRÔNICO Nº 025/2025/SMD, PROCESSO ADMINISTRATIVO Nº 00004.20251211/0001-80, REALIZADO PELO MUNICÍPIO DE JUCÁS/CE.",
+        "dataPublicacao": "2026-11-16T11:44:16",
+        "numeroControlePNCP": "06738132000100-1-000070/2026",
+        "linkSistemaOrigem": null
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "PERNAMBUCO TRIBUNAL DE JUSTICA",
+        "uf": "PE",
+        "municipio": "Recife",
+        "objeto": "fornecimento de até 200 (duzentas) subscrições de licença de uso da plataforma GitLab Ultimate, na modalidade Self-Managed",
+        "dataPublicacao": "2026-11-16T12:06:08",
+        "numeroControlePNCP": "11431327000134-1-000130/2026",
+        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/119368"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE ARRAIAL DO CABO",
+        "uf": "RJ",
+        "municipio": "Arraial do Cabo",
+        "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA EXECUÇÃO DE\r\nSERVIÇOS DE ENGENHARIA PARA MELHORIA, REFORMAS E CONSERVAÇÃO DE\r\nPAVIMENTAÇÃO EM BLOCOS INTERTRAVADOS DE CONCRETO (BLOQUETES),\r\nCOMPREENDENDO O FORNECIMENTO DE MATERIAIS, MÃO DE OBRA,\r\nEQUIPAMENTOS E DEMAIS INSUMOS, EM LOGRADOUROS URBANOS DO\r\nMUNICÍPIO DE ARRAIAL DO CABO/RJ, por meio de adesão à Ata de Registro de\r\nPreços nº 36/2025, decorrente do Pregão Eletrônico nº 21/2025 (Processo Licitatório\r\nnº 32/2025), gerenciada pelo Consórcio Intermunicipal Multifinalitário do Vale do\r\nParaibuna – CIMPAR.",
+        "dataPublicacao": "2026-11-16T14:31:34",
+        "numeroControlePNCP": "27792373000107-1-000167/2025",
+        "linkSistemaOrigem": "Link Não Informado"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE TIMOTEO",
+        "uf": "MG",
+        "municipio": "Timóteo",
+        "objeto": "Contratação, por meio de adesão à Ata de Registro de Preços nº 042/2024, decorrente do Pregão Eletrônico nº 035/2024 e gerenciada pelo Ministério Público do Estado do Amapá (MPAP), de licenças de uso do Google Workspace Enterprise (edições Starter, Standard e Plus), pelo período de 36 (trinta e seis) meses, e de serviço de repasse de conhecimento (treinamento) sobre a plataforma Google Workspace, para atender à Prefeitura Municipal de Timóteo/MG.",
+        "dataPublicacao": "2026-11-19T13:01:31",
+        "numeroControlePNCP": "19875020000134-1-000110/2026",
+        "linkSistemaOrigem": "https://app2.ammlicita.org.br/pesquisa/119822"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "PERNAMBUCO TRIBUNAL DE JUSTICA",
+        "uf": "PE",
+        "municipio": "Recife",
+        "objeto": "Intenção de Registro de preço para Aquisição de materiais de construção como anel de vedação, assento sanitário, bacia sanitária, registros, torneiras, válvulas, e artigos correlatos.",
+        "dataPublicacao": "2026-11-26T10:58:50",
+        "numeroControlePNCP": "11431327000134-1-000134/2026",
+        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/120333"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "PERNAMBUCO TRIBUNAL DE JUSTICA",
+        "uf": "PE",
+        "municipio": "Recife",
+        "objeto": "Intenção de Registro de preço para aquisição de TVs de LED, mesas de som, caixas de som, microfones e seus acessórios, visando atender às necessidades das Sessões do Tribunal do Júri e das Varas Criminais do Tribunal de Justiça de Pernambuco - TJPE.",
+        "dataPublicacao": "2026-11-26T11:11:12",
+        "numeroControlePNCP": "11431327000134-1-000135/2026",
+        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/120442"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "PERNAMBUCO TRIBUNAL DE JUSTICA",
+        "uf": "PE",
+        "municipio": "Recife",
+        "objeto": "Intenção de Registro de preço para aquisição de Letreiros (letras/números) em aço inox AISI 304, cujos quantitativos foram estimados para atendimento das demandas pelo período de 12 (doze) meses, visando suprir as necessidades das unidades administrativas e judiciárias do Tribunal de Justiça de Pernambuco – TJPE",
+        "dataPublicacao": "2026-11-26T11:32:59",
+        "numeroControlePNCP": "11431327000134-1-000136/2026",
+        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/120446"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE SANTANA DO PARAISO",
+        "uf": "MG",
+        "municipio": "Santana do Paraíso",
+        "objeto": "A presente manifestação tem como objeto a intenção de registro de preços &quot;para aquisição de coletes personalizados para atender as demandas da Prefeitura Municipal de Santana do Paraíso, conforme Termo de Referência&quot;.",
+        "dataPublicacao": "2026-11-26T15:37:43",
+        "numeroControlePNCP": "38515573000120-1-000177/2026",
+        "linkSistemaOrigem": "https://app2.ammlicita.org.br/pesquisa/120431"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE TIMOTEO",
+        "uf": "MG",
+        "municipio": "Timóteo",
+        "objeto": "Adesão à Ata de Registro de Preços nº 01/2025, decorrente do Processo Licitatório nº 003/2025, Pregão Eletrônico nº 002/2025, conduzidos pelo Consórcio de Desenvolvimento dos Municípios Mineiros - CODEMM, para aquisição parcelada e sob demanda de medicamentos integrantes do Lote 01 da referida Ata, abrangendo medicamentos genéricos, similares, genéricos e similares injetáveis, biológicos e específicos, destinados ao abastecimento da Rede Municipal de Saúde, ao atendimento das necessidades da Assistência Farmacêutica, medicamentos constantes da Relação Municipal de Medicamentos Essenciais - REMUME, bem como das demandas excepcionais e do cumprimento de determinações judiciais, conforme especificações, condições e percentuais de desconto estabelecidos na Ata de Registro de Preços e em seus documentos integrantes.",
+        "dataPublicacao": "2026-11-30T15:02:04",
+        "numeroControlePNCP": "19875020000134-1-000113/2026",
+        "linkSistemaOrigem": "https://app2.ammlicita.org.br/pesquisa/120764"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE TIMOTEO",
+        "uf": "MG",
+        "municipio": "Timóteo",
+        "objeto": "Adesão à Ata de Registro de Preços nº 001/2026, decorrente do Processo Licitatório nº 001/2026, do Consórcio Intermunicipal Multifinalitário do Entorno de Salinas - CIMES, para eventual e futura aquisição, de forma parcelada, de bens duráveis para Atenção Básica, bens duráveis para o Laboratório Municipal, equipamentos médicos, materiais médico-hospitalares, materiais de laboratório, produtos e reagentes laboratoriais, materiais saneantes, materiais de consumo odontológicos e materiais permanentes e equipamentos odontológicos, destinados ao atendimento das necessidades da Secretaria Municipal de Saúde e Qualidade de Vida e das unidades integrantes da Rede Municipal de Saúde do Município de Timóteo/MG.",
+        "dataPublicacao": "2026-12-01T12:02:40",
+        "numeroControlePNCP": "19875020000134-1-000115/2026",
+        "linkSistemaOrigem": "https://app2.ammlicita.org.br/pesquisa/120886"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE XIQUE-XIQUE",
+        "uf": "BA",
+        "municipio": "Xique-Xique",
+        "objeto": "Contratação para aquisição de fogos de artifícios para realização de mega show pirotécnico em comemoração ao Réveillon de 2026/2027, nesta Cidade de Xique-Xique/Ba.",
+        "dataPublicacao": "2026-12-02T10:32:09",
+        "numeroControlePNCP": "13880257000127-1-000086/2026",
+        "linkSistemaOrigem": "compras@xiquexique.ba.gov.br"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE SAO PEDRO DO SUACUI",
+        "uf": "MG",
+        "municipio": "São Pedro do Suaçuí",
+        "objeto": "REGISTRO DE PREÇOS PARA LOCAÇÃO DE ESTRUTURAS PARA EVENTOS TAIS COMO BARRACAS PADRONIZADAS, FECHAMENTO PARA FESTAS, GRADIL, PALCO, SISTEMA DE ILUMINAÇÃO E SONORIZAÇÃO, BANHEIROS QUÍMICOS, GERADOR DE ENERGIA, BARRACAS, TELÕES, TENDAS, BEM COMO SERVIÇOS DE BRIGADISTA, PESSOAL DE APOIO, ENTRE OUTROS PARA ATENDER AS DEMANDAS DO MUNICIPIO DE SAO PEDRO DO SUAÇUÍ/MG.",
+        "dataPublicacao": "2026-12-02T15:27:52",
+        "numeroControlePNCP": "18409243000143-1-000037/2026",
+        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/120915"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE CROATA",
+        "uf": "CE",
+        "municipio": "Croatá",
+        "objeto": "REGISTRO DE PREÇO PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE CONFECÇÃO DE MATERIAL GRÁFICO, IMPRESSOS, SERIGRAFIA, MALHARIA EM GERAL E COMUNICAÇÃO VISUAL PARA ATENDER ÀS NECESSIDADES DAS DIVERSAS SECRETARIAS DO MUNICÍPIO DE CROATÁ-CE.",
+        "dataPublicacao": "2026-12-02T17:00:41",
+        "numeroControlePNCP": "10462349000107-1-000078/2026",
+        "linkSistemaOrigem": "https://bnc.org.br"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE SANTANA DO PARAISO",
+        "uf": "MG",
+        "municipio": "Santana do Paraíso",
+        "objeto": "A presente manifestação tem como objeto a intenção de registro de preços “para futura e eventual aquisição de bebedouros e purificadores de água, conforme Termo de Referência”.",
+        "dataPublicacao": "2026-12-03T11:38:01",
+        "numeroControlePNCP": "38515573000120-1-000183/2026",
+        "linkSistemaOrigem": "https://app2.ammlicita.org.br/pesquisa/121126"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE TAQUARACU DE MINAS",
+        "uf": "MG",
+        "municipio": "Taquaraçu de Minas",
+        "objeto": "Intenção de Registro de Preços (IRP), tem como objeto o Registro de preços para futura e eventual contratação de empresa especializada na prestação de serviços de gerenciamento informatizado da frota do Município de Taquaraçu de Minas, compreendendo o abastecimento de combustíveis e a manutenção preventiva e corretiva de veículos, máquinas e equipamentos, por meio de sistema informatizado acessível via internet e de rede de estabelecimentos credenciados.",
+        "dataPublicacao": "2026-12-03T14:52:09",
+        "numeroControlePNCP": "18302315000159-1-000079/2026",
+        "linkSistemaOrigem": "https://app2.ammlicita.org.br/pesquisa/121160"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "CONSORCIO INTERMUNICIPAL MULTIFINALITARIO CIS-VERDE",
+        "uf": "MG",
+        "municipio": "Carangola",
+        "objeto": "Registro de preços para futura e eventual contratação de empresa especializada no fornecimento de óculos de grau completos, compreendendo lentes oftálmicas, armações, montagem e acessórios, incluindo os serviços de medição e ajustes necessários, destinados ao atendimento das demandas dos municípios consorciados, conforme especificações técnicas, quantitativos e condições estabelecidas neste Edital e seus anexos.",
+        "dataPublicacao": "2026-12-08T08:35:51",
+        "numeroControlePNCP": "02034350000102-1-000072/2026",
+        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/121531"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "PERNAMBUCO TRIBUNAL DE JUSTICA",
+        "uf": "PE",
+        "municipio": "Recife",
+        "objeto": "Intenção de Registro de preço destinada à eventual aquisição de MATERIAIS DE REFRIGERAÇÃO, visando atender à manutenção, à conservação e às adequações do Fórum Des. Rodolfo Aureliano, nos termos do Documento de Formalização da Demanda e dos projetos de readequação dos espaços elaborados pela Diretoria de Engenharia e Arquitetura do TJPE",
+        "dataPublicacao": "2026-12-14T11:47:49",
+        "numeroControlePNCP": "11431327000134-1-000146/2026",
+        "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/122015"
+      }
+    ],
     "erros": [
-      "Falha ao consultar modalidade 10 (Manifestação de Interesse): HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /api/consulta/v1/contratacoes/publicacao?dataInicial=20261114&dataFinal=20261214&codigoModalidadeContratacao=10&pagina=1&tamanhoPagina=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='pncp.gov.br', port=443) at 0x726de52d3170>, 'Connection to pncp.gov.br timed out. (connect timeout=60)'))",
-      "Falha ao consultar modalidade 12 (Credenciamento): HTTPSConnectionPool(host='pncp.gov.br', port=443): Max retries exceeded with url: /api/consulta/v1/contratacoes/publicacao?dataInicial=20261114&dataFinal=20261214&codigoModalidadeContratacao=12&pagina=1&tamanhoPagina=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='pncp.gov.br', port=443) at 0x726de52d3b90>, 'Connection to pncp.gov.br timed out. (connect timeout=60)'))"
+      "Falha ao consultar modalidade 12 (Credenciamento): 429 Client Error: Too Many Requests for url: https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261115&dataFinal=20261215&codigoModalidadeContratacao=12&pagina=6&tamanhoPagina=50"
     ]
   }
 }
