@@ -1,11 +1,50 @@
 {
   "transferegov": {
-    "geradoEm": "2026-12-30",
+    "geradoEm": "2026-12-31",
     "municipio": "Junqueirópolis",
     "ibge": 3526001,
     "totalProgramasAbertos": 2,
     "valorHistoricoCaptado": 1764561.0,
     "oportunidades": [
+      {
+        "idPrograma": 224,
+        "cdPrograma": "2026 - 00119",
+        "nmPrograma": "2174 - Assistência Especializada em Saúde - Chamamento Público 03/2026",
+        "nmEnteRepassador": "FUNDO ESTADUAL DE SAUDE DO ESTADO RORAIMA",
+        "tpInstrumento": "Termo de Fomento",
+        "urlPortal": "https://parcerias.transferegov.sistema.gov.br/ep-atos-prep-web/atos-prep/programa/detalhamento/224",
+        "captacaoInicio": "2026-12-01",
+        "captacaoFim": "2026-12-31",
+        "condicionantes": [
+          "20 - Demais declarações exigidas pelo Edital (Anexo III)",
+          "21 - Regulamento de compras e contratações, quando exigível",
+          "19 - Plano de Trabalho (fase do item 19-A do Edital)",
+          "01 - Estatuto registrado e suas alterações",
+          "02 - Ata de eleição do quadro dirigente atual ou documento equivalente",
+          "03 - Relação nominal atualizada dos dirigentes (endereço, RG e CPF)",
+          "04 - Comprovante de inscrição no CNPJ com, no mínimo, 2 (dois) anos de cadastro ativo",
+          "05 - Certidão de Débitos Relativos a Créditos Tributários Federais e à Dívida Ativa da União",
+          "06 - Certidão Negativa quanto à Dívida Ativa do Estado de Roraima",
+          "07 - Certidão Negativa de Débitos do Município sede da OSC",
+          "08 - Certificado de Regularidade do FGTS – CRF",
+          "09 - Certidão Negativa de Débitos Trabalhistas – CNDT",
+          "10 - Certidão Negativa do Tribunal de Contas do Estado de Roraima",
+          "11 - Declaração de inexistência de dirigente membro de Poder, do Ministério Público ou dirigente da administração estadual (Anexo III)",
+          "12 - Declaração de não incidência nas vedações do art. 39 da Lei nº 13.019/2014 (Anexo III)",
+          "13 - Comprovação de funcionamento no endereço declarado",
+          "14 - Documentos de experiência prévia mínima de 1 (um) ano e de capacidade técnica e operacional",
+          "15 - Certidão de Adimplência da Controladoria-Geral do Estado",
+          "16 - Consulta à CGE e ao FIPLAN (realizada pela SESAU)",
+          "17 - Documentos relativos às instalações e licenças sanitárias (até 60 dias da celebração, quando for o caso)",
+          "18 - Registros profissionais e habilitação da equipe"
+        ],
+        "anexos": [
+          "Publicação do Edital nº 03/2026 no DOE nº 5285",
+          "Anexos do Edital de Chamamento Público nº 03/2026",
+          "Edital de Chamamento Público nº 03/2026"
+        ],
+        "minuta": "MINUTA DE PLANO DE TRABALHO (rascunho automático — revisar antes de usar)\nGerado em 2026-12-31\n\nMUNICÍPIO PROPONENTE: Junqueirópolis - SP\n\nPROGRAMA: 2174 - Assistência Especializada em Saúde - Chamamento Público 03/2026\nCÓDIGO: 2026 - 00119\nÓRGÃO REPASSADOR: FUNDO ESTADUAL DE SAUDE DO ESTADO RORAIMA\nINSTRUMENTO: Termo de Fomento\n\nEDITAL/PROGRAMA NO PORTAL: https://parcerias.transferegov.sistema.gov.br/ep-atos-prep-web/atos-prep/programa/detalhamento/224\n\nJANELA DE CAPTAÇÃO: 2026-12-01 a 2026-12-31\n\n1. OBJETO\n[Adaptar ao projeto específico de Junqueirópolis a partir do objetivo do programa abaixo]\n\n2. OBJETIVO DO PROGRAMA (referência oficial)\nConstitui objetivo geral da parceria ampliar a oferta de ações e serviços especializados em saúde da mulher, mediante a realização de consultas e exames de imagem, de forma complementar à capacidade assistencial existente na rede estadual de saúde, contribuindo para a ampliação do acesso, a redução de barreiras assistenciais, o atendimento em tempo oportuno e o fortalecimento da atenção integral à saúde da mulher.\n\n3. PROBLEMA QUE O PROGRAMA ENDEREÇA\nA presente iniciativa decorre da necessidade de ampliação da oferta de ações e serviços especializados em saúde da mulher, diante da necessidade identificada na rede estadual de saúde e da importância de assegurar o acesso da população aos serviços de atenção especializada.O Centro de Referência da Saúde da Mulher – CRSM, localizado em Boa Vista/RR, constitui unidade de referência para a assistência especializada em saúde da mulher, tendo sido identificada a necessidade de ampliação da capacidade de atendimento, especialmente diante da insuficiência de profissionais especializados e da demanda existente.Conforme registrado no Ofício nº 57/2026/SESAU/CGAE/DPAO/CRSM, de 13 de julho de 2026, foi identificada situação de déficit significativo de médicos especialistas no CRSM, com apenas 01 (um) profissional por área, circunstância que compromete a capacidade de atendimento e a continuidade da assistência, contribuindo para a formação e manutenção de demanda reprimida. Entre as necessidades identificadas encontra-se a ampliação da oferta de ultrassonografia mamária.\n\n4. PÚBLICO-ALVO\nConstitui público-alvo da parceria a população feminina a partir de 13 (treze) anos de idade, que necessite dos serviços especializados de saúde da mulher abrangidos pelo objeto deste Chamamento Público.\n\n5. RESULTADO ESPERADO\nConstituem resultados esperados da parceria:I – ampliação do acesso das mulheres aos serviços especializados de saúde;II – ampliação da oferta de consultas nas áreas de Clínica Geral, Ginecologia e Mastologia;III – ampliação da oferta de exames de Ultrassonografia Mamária, Ultrassonografia Pélvica, Ultrassonografia Transvaginal e Mamografia;IV – redução das barreiras de acesso aos serviços especializados de saúde da mulher;V – contribuição para a redução da demanda reprimida por consultas e exames especializados, quando mensurável;VI – favorecimento do diagnóstico em tempo oportuno;VII – fortalecimento da assistência integral à saúde da mulher;VIII – ampliação da capacidade de resposta da rede estadual de saúde diante da demanda assistencial identificada;IX – fortalecimento da articulação entre os serviços objeto da parceria e a rede estadual de saúde.\n\n6. JUSTIFICATIVA LOCAL\n[Preencher: por que Junqueirópolis precisa deste recurso — dado local, diagnóstico, demanda]\n\n7. CRONOGRAMA E METAS\n[Preencher junto com a secretaria responsável]\n\n8. CONDICIONANTES PARA RECEPÇÃO DE RECURSOS (do portal, cláusula suspensiva)\n- 20 - Demais declarações exigidas pelo Edital (Anexo III)\n- 21 - Regulamento de compras e contratações, quando exigível\n- 19 - Plano de Trabalho (fase do item 19-A do Edital)\n- 01 - Estatuto registrado e suas alterações\n- 02 - Ata de eleição do quadro dirigente atual ou documento equivalente\n- 03 - Relação nominal atualizada dos dirigentes (endereço, RG e CPF)\n- 04 - Comprovante de inscrição no CNPJ com, no mínimo, 2 (dois) anos de cadastro ativo\n- 05 - Certidão de Débitos Relativos a Créditos Tributários Federais e à Dívida Ativa da União\n- 06 - Certidão Negativa quanto à Dívida Ativa do Estado de Roraima\n- 07 - Certidão Negativa de Débitos do Município sede da OSC\n- 08 - Certificado de Regularidade do FGTS – CRF\n- 09 - Certidão Negativa de Débitos Trabalhistas – CNDT\n- 10 - Certidão Negativa do Tribunal de Contas do Estado de Roraima\n- 11 - Declaração de inexistência de dirigente membro de Poder, do Ministério Público ou dirigente da administração estadual (Anexo III)\n- 12 - Declaração de não incidência nas vedações do art. 39 da Lei nº 13.019/2014 (Anexo III)\n- 13 - Comprovação de funcionamento no endereço declarado\n- 14 - Documentos de experiência prévia mínima de 1 (um) ano e de capacidade técnica e operacional\n- 15 - Certidão de Adimplência da Controladoria-Geral do Estado\n- 16 - Consulta à CGE e ao FIPLAN (realizada pela SESAU)\n- 17 - Documentos relativos às instalações e licenças sanitárias (até 60 dias da celebração, quando for o caso)\n- 18 - Registros profissionais e habilitação da equipe\n\n9. DOCUMENTOS/ANEXOS DO PROGRAMA (baixar no portal)\n- Publicação do Edital nº 03/2026 no DOE nº 5285\n- Anexos do Edital de Chamamento Público nº 03/2026\n- Edital de Chamamento Público nº 03/2026\n\n---\nFonte dos dados do programa: API pública Transferegov (api-publica.transferegov.gestao.gov.br)\nEste documento é um ponto de partida gerado automaticamente. Não substitui análise técnica\nnem o formulário oficial exigido pelo órgão repassador.\n"
+      },
       {
         "idPrograma": 174,
         "cdPrograma": "2026 - 00069",
@@ -23,27 +62,7 @@
           "Modelo de Comprovação de capacidade técnica",
           "ORIENTAÇÕES PARA APRESENTAÇÃO DE PROPOSTAS NO ÂMBITO DO PROGRAMA  LIR - COPA FEMININA 2027"
         ],
-        "minuta": "MINUTA DE PLANO DE TRABALHO (rascunho automático — revisar antes de usar)\nGerado em 2026-12-30\n\nMUNICÍPIO PROPONENTE: Junqueirópolis - SP\n\nPROGRAMA: LIR - COPA FEMININA 2027\nCÓDIGO: 2026 - 00069\nÓRGÃO REPASSADOR: Ministério do Meio Ambiente\nINSTRUMENTO: Lei de Incentivo à Reciclagem - Declaração de Responsabilidade\n\nEDITAL/PROGRAMA NO PORTAL: https://parcerias.transferegov.sistema.gov.br/ep-atos-prep-web/atos-prep/programa/detalhamento/174\n\nJANELA DE CAPTAÇÃO: 2026-12-01 a 2027-01-31\n\n1. OBJETO\n[Adaptar ao projeto específico de Junqueirópolis a partir do objetivo do programa abaixo]\n\n2. OBJETIVO DO PROGRAMA (referência oficial)\nO objetivo da LIR (Lei de Incentivo à Reciclagem) é fomentar o desenvolvimento sustentável e a economia circular por meio do incentivo a projetos que promovam a reciclagem, o reúso de materiais e a responsabilidade compartilhada pelo ciclo de vida dos produtos. No contexto da Copa do Mundo Feminina de 2027, o programa visa impulsionar a implementação de soluções inovadoras e inclusivas de gestão de resíduos nos eventos esportivos, promovendo a redução do descarte inadequado, o aumento das taxas de reciclagem e a valorização de cooperativas e trabalhadores da cadeia da reciclagem.\n\n3. PROBLEMA QUE O PROGRAMA ENDEREÇA\nImplementar um sistema estruturado e integrado de coleta seletiva e reciclagem nos estádios e áreas de festividades e áreas comuns do público das oito cidades-sede da Copa do Mundo Feminina de 2027, com a participação direta de catadoras e catadores, assegurando sua remuneração por serviços ambientais e seu reconhecimento como agentes da economia circular.\n\n4. PÚBLICO-ALVO\nEmpreendimentos de Catadoras e Catadores de Materiais Recicláveis sediados nas cidades sede da Copa do Mundo Feminina de 2027: Belo Horizonte, Brasília, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador e São Paulo.\n\n5. RESULTADO ESPERADO\n(não informado pela fonte)\n\n6. JUSTIFICATIVA LOCAL\n[Preencher: por que Junqueirópolis precisa deste recurso — dado local, diagnóstico, demanda]\n\n7. CRONOGRAMA E METAS\n[Preencher junto com a secretaria responsável]\n\n8. CONDICIONANTES PARA RECEPÇÃO DE RECURSOS (do portal, cláusula suspensiva)\n(nenhum requisito publicado nesse programa até o momento)\n\n9. DOCUMENTOS/ANEXOS DO PROGRAMA (baixar no portal)\n- Orientações - Resultados Esperados\n- Orientações - Clasificação de Despesas\n- Modelo de declaração de inexistência de sobreposição de recursos\n- Modelo de Comprovação de capacidade técnica\n- ORIENTAÇÕES PARA APRESENTAÇÃO DE PROPOSTAS NO ÂMBITO DO PROGRAMA  LIR - COPA FEMININA 2027\n\n---\nFonte dos dados do programa: API pública Transferegov (api-publica.transferegov.gestao.gov.br)\nEste documento é um ponto de partida gerado automaticamente. Não substitui análise técnica\nnem o formulário oficial exigido pelo órgão repassador.\n"
-      },
-      {
-        "idPrograma": 208,
-        "cdPrograma": "2026 - 00103",
-        "nmPrograma": "Proposta PROPAG Estado de Roraima SEED",
-        "nmEnteRepassador": "SECRETARIA DE ESTADO DE EDUCACAO E DESPORTO",
-        "tpInstrumento": "Convênio",
-        "urlPortal": "https://parcerias.transferegov.sistema.gov.br/ep-atos-prep-web/atos-prep/programa/detalhamento/208",
-        "captacaoInicio": null,
-        "captacaoFim": null,
-        "condicionantes": [
-          "Atender aos itens do Cheklist anexo na aba dados."
-        ],
-        "anexos": [
-          "Nota explicativa para formalização da parceria.",
-          "Parecer PGE Roraima",
-          "Justificativa SEED",
-          "Documentos a serem apresentados na Aba Dados de forma obrigatória."
-        ],
-        "minuta": "MINUTA DE PLANO DE TRABALHO (rascunho automático — revisar antes de usar)\nGerado em 2026-12-30\n\nMUNICÍPIO PROPONENTE: Junqueirópolis - SP\n\nPROGRAMA: Proposta PROPAG Estado de Roraima SEED\nCÓDIGO: 2026 - 00103\nÓRGÃO REPASSADOR: SECRETARIA DE ESTADO DE EDUCACAO E DESPORTO\nINSTRUMENTO: Convênio\n\nEDITAL/PROGRAMA NO PORTAL: https://parcerias.transferegov.sistema.gov.br/ep-atos-prep-web/atos-prep/programa/detalhamento/208\n\n1. OBJETO\n[Adaptar ao projeto específico de Junqueirópolis a partir do objetivo do programa abaixo]\n\n2. OBJETIVO DO PROGRAMA (referência oficial)\nExpansão e Fortalecimento da Educação Profissional.\n\n3. PROBLEMA QUE O PROGRAMA ENDEREÇA\nExpansão da educação profissional e tecnológica para cumprimento das metas estaduais.\n\n4. PÚBLICO-ALVO\nEstudantes: do Ensino Médio regular, da Educação de Jovens e Aultos - EJA e estudantes Pós Ensino Médio.\n\n5. RESULTADO ESPERADO\nInserção no Mercado de Trabalho  de jovens e adultos qualificados para atender as demandas com geração de emprego e renda do público alvo.\n\n6. JUSTIFICATIVA LOCAL\n[Preencher: por que Junqueirópolis precisa deste recurso — dado local, diagnóstico, demanda]\n\n7. CRONOGRAMA E METAS\n[Preencher junto com a secretaria responsável]\n\n8. CONDICIONANTES PARA RECEPÇÃO DE RECURSOS (do portal, cláusula suspensiva)\n- Atender aos itens do Cheklist anexo na aba dados.\n\n9. DOCUMENTOS/ANEXOS DO PROGRAMA (baixar no portal)\n- Nota explicativa para formalização da parceria.\n- Parecer PGE Roraima\n- Justificativa SEED\n- Documentos a serem apresentados na Aba Dados de forma obrigatória.\n\n---\nFonte dos dados do programa: API pública Transferegov (api-publica.transferegov.gestao.gov.br)\nEste documento é um ponto de partida gerado automaticamente. Não substitui análise técnica\nnem o formulário oficial exigido pelo órgão repassador.\n"
+        "minuta": "MINUTA DE PLANO DE TRABALHO (rascunho automático — revisar antes de usar)\nGerado em 2026-12-31\n\nMUNICÍPIO PROPONENTE: Junqueirópolis - SP\n\nPROGRAMA: LIR - COPA FEMININA 2027\nCÓDIGO: 2026 - 00069\nÓRGÃO REPASSADOR: Ministério do Meio Ambiente\nINSTRUMENTO: Lei de Incentivo à Reciclagem - Declaração de Responsabilidade\n\nEDITAL/PROGRAMA NO PORTAL: https://parcerias.transferegov.sistema.gov.br/ep-atos-prep-web/atos-prep/programa/detalhamento/174\n\nJANELA DE CAPTAÇÃO: 2026-12-01 a 2027-01-31\n\n1. OBJETO\n[Adaptar ao projeto específico de Junqueirópolis a partir do objetivo do programa abaixo]\n\n2. OBJETIVO DO PROGRAMA (referência oficial)\nO objetivo da LIR (Lei de Incentivo à Reciclagem) é fomentar o desenvolvimento sustentável e a economia circular por meio do incentivo a projetos que promovam a reciclagem, o reúso de materiais e a responsabilidade compartilhada pelo ciclo de vida dos produtos. No contexto da Copa do Mundo Feminina de 2027, o programa visa impulsionar a implementação de soluções inovadoras e inclusivas de gestão de resíduos nos eventos esportivos, promovendo a redução do descarte inadequado, o aumento das taxas de reciclagem e a valorização de cooperativas e trabalhadores da cadeia da reciclagem.\n\n3. PROBLEMA QUE O PROGRAMA ENDEREÇA\nImplementar um sistema estruturado e integrado de coleta seletiva e reciclagem nos estádios e áreas de festividades e áreas comuns do público das oito cidades-sede da Copa do Mundo Feminina de 2027, com a participação direta de catadoras e catadores, assegurando sua remuneração por serviços ambientais e seu reconhecimento como agentes da economia circular.\n\n4. PÚBLICO-ALVO\nEmpreendimentos de Catadoras e Catadores de Materiais Recicláveis sediados nas cidades sede da Copa do Mundo Feminina de 2027: Belo Horizonte, Brasília, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador e São Paulo.\n\n5. RESULTADO ESPERADO\n(não informado pela fonte)\n\n6. JUSTIFICATIVA LOCAL\n[Preencher: por que Junqueirópolis precisa deste recurso — dado local, diagnóstico, demanda]\n\n7. CRONOGRAMA E METAS\n[Preencher junto com a secretaria responsável]\n\n8. CONDICIONANTES PARA RECEPÇÃO DE RECURSOS (do portal, cláusula suspensiva)\n(nenhum requisito publicado nesse programa até o momento)\n\n9. DOCUMENTOS/ANEXOS DO PROGRAMA (baixar no portal)\n- Orientações - Resultados Esperados\n- Orientações - Clasificação de Despesas\n- Modelo de declaração de inexistência de sobreposição de recursos\n- Modelo de Comprovação de capacidade técnica\n- ORIENTAÇÕES PARA APRESENTAÇÃO DE PROPOSTAS NO ÂMBITO DO PROGRAMA  LIR - COPA FEMININA 2027\n\n---\nFonte dos dados do programa: API pública Transferegov (api-publica.transferegov.gestao.gov.br)\nEste documento é um ponto de partida gerado automaticamente. Não substitui análise técnica\nnem o formulário oficial exigido pelo órgão repassador.\n"
       }
     ],
     "historico": [
@@ -122,13 +141,13 @@
     ]
   },
   "pncp": {
-    "geradoEm": "2026-12-30",
+    "geradoEm": "2026-12-31",
     "janelaDias": 30,
     "modalidadesConsultadas": [
       "Manifestação de Interesse",
       "Credenciamento"
     ],
-    "totalAvisos": 31,
+    "totalAvisos": 32,
     "avisos": [
       {
         "modalidade": "Manifestação de Interesse",
@@ -305,16 +324,6 @@
         "orgao": "MUNICIPIO DE TIMOTEO",
         "uf": "MG",
         "municipio": "Timóteo",
-        "objeto": "Adesão à Ata de Registro de Preços nº 01/2025, decorrente do Processo Licitatório nº 003/2025, Pregão Eletrônico nº 002/2025, conduzidos pelo Consórcio de Desenvolvimento dos Municípios Mineiros - CODEMM, para aquisição parcelada e sob demanda de medicamentos integrantes do Lote 01 da referida Ata, abrangendo medicamentos genéricos, similares, genéricos e similares injetáveis, biológicos e específicos, destinados ao abastecimento da Rede Municipal de Saúde, ao atendimento das necessidades da Assistência Farmacêutica, medicamentos constantes da Relação Municipal de Medicamentos Essenciais - REMUME, bem como das demandas excepcionais e do cumprimento de determinações judiciais, conforme especificações, condições e percentuais de desconto estabelecidos na Ata de Registro de Preços e em seus documentos integrantes.",
-        "dataPublicacao": "2026-11-30T15:02:04",
-        "numeroControlePNCP": "19875020000134-1-000113/2026",
-        "linkSistemaOrigem": "https://app2.ammlicita.org.br/pesquisa/120764"
-      },
-      {
-        "modalidade": "Manifestação de Interesse",
-        "orgao": "MUNICIPIO DE TIMOTEO",
-        "uf": "MG",
-        "municipio": "Timóteo",
         "objeto": "Adesão à Ata de Registro de Preços nº 001/2026, decorrente do Processo Licitatório nº 001/2026, do Consórcio Intermunicipal Multifinalitário do Entorno de Salinas - CIMES, para eventual e futura aquisição, de forma parcelada, de bens duráveis para Atenção Básica, bens duráveis para o Laboratório Municipal, equipamentos médicos, materiais médico-hospitalares, materiais de laboratório, produtos e reagentes laboratoriais, materiais saneantes, materiais de consumo odontológicos e materiais permanentes e equipamentos odontológicos, destinados ao atendimento das necessidades da Secretaria Municipal de Saúde e Qualidade de Vida e das unidades integrantes da Rede Municipal de Saúde do Município de Timóteo/MG.",
         "dataPublicacao": "2026-12-01T12:02:40",
         "numeroControlePNCP": "19875020000134-1-000115/2026",
@@ -412,6 +421,16 @@
       },
       {
         "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE CONTAGEM",
+        "uf": "MG",
+        "municipio": "Contagem",
+        "objeto": "Contratação empresa especializada na prestação de serviços de comunicação unificada em nuvem (Hosted PABX / Comunicação Unificada), abrangendo licenciamento de ramais virtuais, entroncamento SIP, fornecimento de aparelhos telefônicos IP e serviços de implantação, suporte e manutenção para atender as necessidades da TransCon.\r\n ",
+        "dataPublicacao": "2026-12-17T16:26:33",
+        "numeroControlePNCP": "18715508000131-1-000211/2026",
+        "linkSistemaOrigem": "https://portal.contagem.mg.gov.br/portal/editais/0/1/6239"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
         "orgao": "MUNICIPIO DE SANTANA DO PARAISO",
         "uf": "MG",
         "municipio": "Santana do Paraíso",
@@ -439,10 +458,20 @@
         "dataPublicacao": "2026-12-23T18:54:23",
         "numeroControlePNCP": "19875020000134-1-000123/2026",
         "linkSistemaOrigem": "https://app2.ammlicita.org.br/pesquisa/122792"
+      },
+      {
+        "modalidade": "Manifestação de Interesse",
+        "orgao": "MUNICIPIO DE SANTANA DO PARAISO",
+        "uf": "MG",
+        "municipio": "Santana do Paraíso",
+        "objeto": "A presente manifestação tem como objeto a intenção de registro de preços &quot;para aquisições futuras de concreto betuminoso usinado a quente para aplicação à frio a ser utilizado em serviços de tapa-buracos em ruas e avenidas pela Secretaria Municipal de Obras do Município de Santana do Paraíso.&quot;.",
+        "dataPublicacao": "2026-12-30T14:34:00",
+        "numeroControlePNCP": "38515573000120-1-000199/2026",
+        "linkSistemaOrigem": "https://app2.ammlicita.org.br/pesquisa/122973"
       }
     ],
     "erros": [
-      "Falha ao consultar modalidade 12 (Credenciamento): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "Falha ao consultar modalidade 12 (Credenciamento): 429 Client Error: Too Many Requests for url: https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261201&dataFinal=20261231&codigoModalidadeContratacao=12&pagina=11&tamanhoPagina=50"
     ]
   }
 }
